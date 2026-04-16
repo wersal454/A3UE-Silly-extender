@@ -196,6 +196,14 @@ _petros setVariable ["A3A_Petros_removeActions", _removeActions];
 
 // PETROS DANCE ANIMATIONS
 private _danceAnims = ["Acts_Dance_01", "Acts_Dance_02"];
+if (["PLP_unusedAnims"] call A3U_fnc_hasAddon) then {
+    _danceAnims append ["Acts_MadMetalDancing","Acts_ZozinoDancing"];
+};
+
+if (["PLP_AAAnims"] call A3U_fnc_hasAddon) then {
+    _danceAnims append ["AA_ActsPercMstpSnonWnonDnon_DancingDuoIvan","AA_ActsPercMstpSnonWnonDnon_DancingDuoStefan","AA_ActsPercMstpSnonWnonDnon_DancingStefan"];
+};
+
 private _danceAnimsLower = _danceAnims apply {toLower _x};
 [_petros, selectRandom _danceAnims] remoteExec ["switchMove", 0];
 
