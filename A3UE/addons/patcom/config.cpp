@@ -21,5 +21,3 @@ class CfgPatches {
 #else
     #include "CfgFunctions.hpp"
 #endif
-
-#include "CfgSounds.hpp"
