@@ -3,11 +3,38 @@ class CfgFunctions
     //be careful when overwriting functions as version updates can break your extension
     class A3A 
     {
-        class Missions 
+        class Ammunition
         {
-            class AS_Official 
+            class ammunitionTransfer
             {
-                file = QPATHTOFOLDER(Missions\fn_as_Official.sqf);
+                file = QPATHTOFOLDER(Ammunition\fn_ammunitionTransfer.sqf);
+            };
+        };
+        class Base
+        {
+            class buildHQ
+            {
+                file = QPATHTOFOLDER(Base\fn_buildHQ.sqf);
+            };
+            class initPetros
+            {
+                file = QPATHTOFOLDER(Base\fn_initPetros.sqf);
+            };
+            class moveHQ
+            {
+                file = QPATHTOFOLDER(Base\fn_moveHQ.sqf);
+            };
+            class petrosParty
+            {
+                file = QPATHTOFOLDER(Base\fn_petrosParty.sqf);
+            };
+            class petrosSpook
+            {
+                file = QPATHTOFOLDER(Base\fn_petrosSpook.sqf);
+            };
+            class petrosTweaking
+            {
+                file = QPATHTOFOLDER(Base\fn_petrosTweaking.sqf);
             };
         };
     };

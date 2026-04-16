@@ -1,0 +1,1093 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="A3AU-ultimate">
+    <Package name="A3-Antistasi-Ultimate-functions">
+        <Key ID="STR_A3AU_init_mods_warning_header">
+            <Original>Warning</Original>
+            <Russian>Предупреждение</Russian>
+            <Korean>경고</Korean>
+            <French>Avertissement</French>
+            <Chinesesimp>警告</Chinesesimp>
+            <Turkish>Uyarı</Turkish>
+        </Key>
+        <Key ID="STR_A3AU_init_mods_warning_text">
+            <Original>Warning. Addons loaded may not work correctly, or work together.%1%1| %2 |%1%1Consider removing them if you encounter any issues.</Original>
+            <Russian>Внимание! Загруженные моды могут работать некорректно или конфликтовать между собой.%1%1| %2 |%1%1Рекомендуем отключить их в случае возникновения ошибок.</Russian>
+            <Korean>경고. 불러온 애드온이 올바르게 작동하지 않거나 함께 작동하지 않을 수 있습니다.%1%1| %2 |%1%1문제가 발생하면 제거하는 것이 좋습니다.</Korean>
+            <French>Attention. Les modules complémentaires chargés peuvent ne pas fonctionner correctement ou ne pas fonctionner ensemble.%1%1| %2 |%1%1Envisagez de les supprimer si vous rencontrez des problèmes.</French>
+            <Chinesesimp>警告。加载的插件可能无法正常工作，或无法协同工作。%1%1| %2 |%1%1如果遇到任何问题，请考虑将其删除。</Chinesesimp>
+            <Turkish>Uyarı. Yüklenen eklentiler düzgün çalışmayabilir veya birlikte çalışmayabilir.%1%1| %2 |%1% 1 Herhangi bir sorunla karşılaşırsanız bunları kaldırmayı düşünün.</Turkish>
+        </Key>
+        <Key ID="STR_A3AU_init_mods_warning_CUP_RHS">
+            <Original>CUP and RHS (Pick One)</Original>
+            <Russian>CUP и RHS (Выберите один из них)</Russian>
+            <Korean>CUP와 RHS (하나만 고르십시오)</Korean>
+            <French>CUP et RHS (en choisir un)</French>
+            <Chinesesimp>CUP 和 RHS (二选一)</Chinesesimp>
+            <Turkish>CUP ve RHS (Birini Seç)</Turkish>
+        </Key>
+        <Key ID="STR_A3AU_init_mods_warning_Advanced_Rappeling">
+            <Original>Advanced Rappeling</Original>
+            <Russian>Advanced Rappeling</Russian>
+            <Korean>Advanced Rappeling</Korean>
+            <French>Advanced Rappeling</French>
+            <Chinesesimp>Advanced Rappeling</Chinesesimp>
+            <Turkish>Advanced Rappeling</Turkish>
+        </Key>
+        <Key ID="STR_A3AU_init_mods_warning_Advanced_Urban_Rappeling">
+            <Original>Advanced Urban Rappeling</Original>
+            <Russian>Advanced Urban Rappeling</Russian>
+            <Korean>Advanced Urban Rappeling</Korean>
+            <French>Advanced Urban Rappeling</French>
+            <Chinesesimp>Advanced Urban Rappeling</Chinesesimp>
+            <Turkish>Advanced Urban Rappeling</Turkish>
+        </Key>
+        <Key ID="STR_A3AU_init_mods_warning_LAMBS_AI">
+            <Original>LAMBS AI</Original>
+            <Russian>LAMBS AI</Russian>
+            <Korean>LAMBS AI</Korean>
+            <French>LAMBS AI</French>
+            <Chinesesimp>LAMBS AI</Chinesesimp>
+            <Turkish>LAMBS AI</Turkish>
+        </Key>
+        <Key ID="STR_A3AU_init_mods_warning_VCOM_AI">
+            <Original>VCOM AI</Original>
+            <Russian>VCOM AI</Russian>
+            <Korean>VCOM AI</Korean>
+            <French>VCOM AI</French>
+            <Chinesesimp>VCOM AI</Chinesesimp>
+            <Turkish>VCOM AI</Turkish>
+        </Key>
+        <Key ID="STR_A3AU_init_mods_warning_AI_CSTG">
+            <Original>AI Cannot See Through Grass</Original>
+            <Russian>AI Cannot See Through Grass</Russian>
+            <Korean>AI Cannot See Through Grass</Korean>
+            <French>AI Cannot See Through Grass</French>
+            <Chinesesimp>AI Cannot See Through Grass</Chinesesimp>
+            <Turkish>AI Cannot See Through Grass</Turkish>
+        </Key>
+        <Key ID="STR_A3AU_init_mods_warning_ASR_AI3">
+            <Original>ASR AI3</Original>
+            <Russian>ASR AI3</Russian>
+            <Korean>ASR AI3</Korean>
+            <French>ASR AI3</French>
+            <Chinesesimp>ASR AI3</Chinesesimp>
+            <Turkish>ASR AI3</Turkish>
+        </Key>
+        <Key ID="STR_A3AU_init_mods_warning_ALiVE">
+            <Original>ALiVE</Original>
+            <Russian>ALiVE</Russian>
+            <Korean>ALiVE</Korean>
+            <French>ALiVE</French>
+            <Chinesesimp>ALiVE</Chinesesimp>
+            <Turkish>ALiVE</Turkish>
+        </Key>
+        <Key ID="STR_A3AU_init_mods_warning_MCC_Sandbox_4">
+            <Original>MCC Sandbox 4</Original>
+            <Russian>MCC Sandbox 4</Russian>
+            <Korean>MCC Sandbox 4</Korean>
+            <French>MCC Sandbox 4</French>
+            <Chinesesimp>MCC Sandbox 4</Chinesesimp>
+            <Turkish>MCC Sandbox 4</Turkish>
+        </Key>
+        <Key ID="STR_A3AU_init_mods_warning_ZHC">
+            <Original>Zulu Headless Client (ZHC)</Original>
+            <Russian>Zulu Headless Client (ZHC)</Russian>
+            <Korean>Zulu Headless Client (ZHC)</Korean>
+            <French>Zulu Headless Client (ZHC)</French>
+            <Chinesesimp>Zulu Headless Client (ZHC)</Chinesesimp>
+            <Turkish>Zulu Headless Client (ZHC)</Turkish>
+        </Key>
+        <Key ID="STR_A3AU_init_mods_warning_PiR">
+            <Original>Project injury Reaction (PiR)</Original>
+            <Russian>Project injury Reaction (PiR)</Russian>
+            <Korean>Project injury Reaction (PiR)</Korean>
+            <French>Project injury Reaction (PiR)</French>
+            <Chinesesimp>Project injury Reaction (PiR)</Chinesesimp>
+            <Turkish>Project injury Reaction (PiR)</Turkish>
+        </Key>
+        <Key ID="STR_A3AU_init_mods_warning_WHK">
+            <Original>Werthles' Headless Module</Original>
+            <Russian>Werthles' Headless Module</Russian>
+            <Korean>Werthles' Headless Module</Korean>
+            <French>Werthles' Headless Module</French>
+            <Chinesesimp>Werthles' Headless Module</Chinesesimp>
+            <Turkish>Werthles' Headless Module</Turkish>
+        </Key>
+        <Key ID="STR_A3AU_init_mods_warning_Wargame">
+            <Original>ZEUS WARGAME</Original>
+            <Russian>ZEUS WARGAME</Russian>
+            <Korean>ZEUS WARGAME</Korean>
+            <French>ZEUS WARGAME</French>
+            <Chinesesimp>ZEUS WARGAME</Chinesesimp>
+            <Turkish>ZEUS WARGAME</Turkish>
+        </Key>
+        <Key ID="STR_A3AU_init_mods_warning_APS">
+            <Original>Armor Plates System</Original>
+            <Russian>Armor Plates System</Russian>
+            <Korean>Armor Plates System</Korean>
+            <French>Armor Plates System</French>
+            <Chinesesimp>Armor Plates System</Chinesesimp>
+            <Turkish>Armor Plates System</Turkish>
+        </Key>
+        <Key ID="STR_A3AU_init_mods_warning_dis">
+            <Original>Dismemberment</Original>
+            <Russian>Dismemberment</Russian>
+            <Korean>Dismemberment</Korean>
+            <French>Dismemberment</French>
+            <Chinesesimp>Dismemberment</Chinesesimp>
+            <Turkish>Dismemberment</Turkish>
+        </Key>
+        <Key ID="STR_A3AU_init_mods_warning_Exile">
+            <Original>Exile</Original>
+            <Russian>Exile</Russian>
+            <Korean>Exile</Korean>
+            <French>Exile</French>
+            <Chinesesimp>Exile</Chinesesimp>
+            <Turkish>Exile</Turkish>
+        </Key>
+        <Key ID="STR_A3AU_init_mods_warning_Lifeline">
+            <Original>Lifeline Revive AI</Original>
+            <Russian>Lifeline Revive AI</Russian>
+            <Korean>Lifeline Revive AI</Korean>
+            <French>Lifeline Revive AI</French>
+            <Chinesesimp>Lifeline Revive AI</Chinesesimp>
+            <Turkish>Lifeline Revive AI</Turkish>
+        </Key>
+    </Package>
+    <Package name="ported">
+        <Key ID="STR_A3A_fn_support_showIntStpCll_TANK">
+            <Original>%1 just sent a tank platoon.</Original>
+            <Chinesesimp>%1刚刚派出了一个坦克排。</Chinesesimp>
+            <Korean>%1이(가) 방금 전차소대를 보냈습니다.</Korean>
+            <Turkish>%1 bir tank müfrezesi gönderdi.</Turkish>
+        </Key>
+    </Package>
+    <Package name="Lockpick">
+        <Key ID="STR_A3AU_action_lockpick_title">
+            <Original>Lockpick</Original>
+            <Russian>Отмычка</Russian>
+            <German>Dietrich</German>
+            <Italian>Grimaldello</Italian>
+            <Spanish>Ganzúa</Spanish>
+            <French>Crochet</French>
+            <Korean>자물쇠 따기</Korean>
+            <Japanese>ピッキング</Japanese>
+            <Chinesesimp>撬锁</Chinesesimp>
+            <Chinese>撬鎖</Chinese>
+            <Polish>Wytrych</Polish>
+            <Czech>Páčidlo</Czech>
+            <Portuguese>Gazua</Portuguese>
+            <Turkish>Maymuncuk</Turkish>
+        </Key>
+        <Key ID="STR_A3AU_action_lockpick_start">
+            <Original>you have started lockpicking %1.</Original>
+            <Russian>Вы начали взламывать %1.</Russian>
+            <German>Du hast begonnen, %1 zu knacken.</German>
+            <Italian>Hai iniziato a scassinare %1.</Italian>
+            <Spanish>Has comenzado a forzar %1.</Spanish>
+            <French>Vous avez commencé à crocheter %1.</French>
+            <Korean>%1 잠금 해제를 시작했습니다.</Korean>
+            <Japanese>%1 のピッキングを開始しました。</Japanese>
+            <Chinesesimp>你开始撬锁 %1。</Chinesesimp>
+            <Chinese>你開始撬鎖 %1。</Chinese>
+            <Polish>Rozpocząłeś wytrychowanie %1.</Polish>
+            <Czech>Začal jsi páčit %1.</Czech>
+            <Portuguese>Você começou a arrombar %1.</Portuguese>
+            <Turkish>%1 kilidini açmaya başladın.</Turkish>
+        </Key>
+        <Key ID="STR_A3AU_action_lockpick_success">
+            <Original>You have successfully lockpicked %1.</Original>
+            <Russian>Вы успешно взломали %1.</Russian>
+            <German>Du hast %1 erfolgreich geknackt.</German>
+            <Italian>Hai scassinato con successo %1.</Italian>
+            <Spanish>Has forzado con éxito %1.</Spanish>
+            <French>Vous avez réussi à crocheter %1.</French>
+            <Korean>%1 잠금 해제에 성공했습니다.</Korean>
+            <Japanese>%1 のピッキングに成功しました。</Japanese>
+            <Chinesesimp>你成功撬开了 %1。</Chinesesimp>
+            <Chinese>你成功撬開了 %1。</Chinese>
+            <Polish>Udało ci się wytrychować %1.</Polish>
+            <Czech>Úspěšně jsi vypáčil %1.</Czech>
+            <Portuguese>Você arrombou %1 com sucesso.</Portuguese>
+            <Turkish>%1 kilidini başarıyla açtın.</Turkish>
+        </Key>
+        <Key ID="STR_A3AU_action_lockpick_aborted">
+            <Original>Lockpicking has been aborted. &lt;br /&gt; An alarm has started. &lt;br /&gt; You are no longer undercover.</Original>
+            <Russian>Взлом был прерван. &lt;br /&gt; Сработала сигнализация. &lt;br /&gt; Вы больше не под прикрытием.</Russian>
+            <German>Das Knacken wurde abgebrochen. &lt;br /&gt; Ein Alarm wurde ausgelöst. &lt;br /&gt; Du bist nicht mehr undercover.</German>
+            <Italian>Lo scasso è stato interrotto. &lt;br /&gt; È scattato un allarme. &lt;br /&gt; Non sei più sotto copertura.</Italian>
+            <Spanish>El forzamiento ha sido abortado. &lt;br /&gt; Se ha activado una alarma. &lt;br /&gt; Ya no estás encubierto.</Spanish>
+            <French>Le crochetage a été interrompu. &lt;br /&gt; Une alarme s'est déclenchée. &lt;br /&gt; Vous n'êtes plus sous couverture.</French>
+            <Korean>자물쇠 따기가 중단되었습니다. &lt;br /&gt; 경보가 울리기 시작했습니다. &lt;br /&gt; 더 이상 위장 상태가 아닙니다.</Korean>
+            <Japanese>ピッキングが中止されました。 &lt;br /&gt; アラームが鳴り始めました。 &lt;br /&gt; もう潜入状態ではありません。</Japanese>
+            <Chinesesimp>撬锁已被中止。 &lt;br /&gt; 警报已触发。 &lt;br /&gt; 你不再是卧底。</Chinesesimp>
+            <Chinese>撬鎖已被中止。 &lt;br /&gt; 警報已觸發。 &lt;br /&gt; 你不再是臥底。</Chinese>
+            <Polish>Wytrychowanie zostało przerwane. &lt;br /&gt; Włączył się alarm. &lt;br /&gt; Nie jesteś już pod przykrywką.</Polish>
+            <Czech>Páčení bylo přerušeno. &lt;br /&gt; Spustil se alarm. &lt;br /&gt; Už nejsi v utajení.</Czech>
+            <Portuguese>O arrombamento foi interrompido. &lt;br /&gt; Um alarme foi ativado. &lt;br /&gt; Você não está mais disfarçado.</Portuguese>
+            <Turkish>Maymuncuk kullanma işlemi iptal edildi. &lt;br /&gt; Alarm çalmaya başladı. &lt;br /&gt; Artık gizli değilsin.</Turkish>
+        </Key>
+        <Key ID="STR_A3AU_action_lockpick_zone_control">
+            <Original>%1 &lt;br /&gt;lockpick time has been decreased since you have control of this zone</Original>
+            <Russian>%1 &lt;br /&gt;время взлома уменьшено, так как вы контролируете эту зону</Russian>
+            <German>%1 &lt;br /&gt;die Schlossknackzeit wurde verkürzt, da du diese Zone kontrollierst</German>
+            <Italian>%1 &lt;br /&gt;il tempo di scassinamento è stato ridotto poiché controlli questa zona</Italian>
+            <Spanish>%1 &lt;br /&gt;el tiempo de ganzuado se ha reducido porque tienes el control de esta zona</Spanish>
+            <French>%1 &lt;br /&gt;le temps de crochetage a été réduit car vous contrôlez cette zone</French>
+            <Korean>%1 &lt;br /&gt;이 지역을 장악했기 때문에 자물쇠 따기 시간이 줄었습니다</Korean>
+            <Japanese>%1 &lt;br /&gt;このエリアを支配しているため、ピッキング時間が短縮されました</Japanese>
+            <Chineseimp>%1 &lt;br /&gt;撬锁时间已减少，因为你控制了此区域</Chineseimp>
+            <Chinese>%1 &lt;br /&gt;撬鎖時間已減少，因為你控制了此區域</Chinese>
+            <Polish>%1 &lt;br /&gt;czas otwierania zamka został skrócony, ponieważ kontrolujesz tę strefę</Polish>
+            <Czech>%1 &lt;br /&gt;čas odemykání byl zkrácen, protože ovládáte tuto zónu</Czech>
+            <Portuguese>%1 &lt;br /&gt;o tempo de arrombamento foi reduzido porque você controla esta zona</Portuguese>
+            <Turkish>%1 &lt;br /&gt;bu bölgeyi kontrol ettiğin için kilit açma süresi azaldı</Turkish>
+        </Key>
+        <Key ID="STR_A3AU_action_lockpick_has_toolkit">
+            <Original>%1 &lt;br /&gt;lockpick time has been decreased since you have a toolkit</Original>
+            <Russian>%1 &lt;br /&gt;время взлома уменьшено, так как у вас есть набор инструментов</Russian>
+            <German>%1 &lt;br /&gt;die Schlossknackzeit wurde verkürzt, da du ein Werkzeugset hast</German>
+            <Italian>%1 &lt;br /&gt;il tempo di scassinamento è stato ridotto poiché hai un kit di attrezzi</Italian>
+            <Spanish>%1 &lt;br /&gt;el tiempo de ganzuado se ha reducido porque tienes un kit de herramientas</Spanish>
+            <French>%1 &lt;br /&gt;le temps de crochetage a été réduit car vous avez une trousse à outils</French>
+            <Korean>%1 &lt;br /&gt;공구 상자가 있기 때문에 자물쇠 따기 시간이 줄었습니다</Korean>
+            <Japanese>%1 &lt;br /&gt;工具キットを持っているため、ピッキング時間が短縮されました</Japanese>
+            <Chineseimp>%1 &lt;br /&gt;由于你有工具包，撬锁时间已减少</Chineseimp>
+            <Chinese>%1 &lt;br /&gt;由於你有工具包，撬鎖時間已減少</Chinese>
+            <Polish>%1 &lt;br /&gt;czas otwierania zamka został skrócony, ponieważ masz zestaw narzędzi</Polish>
+            <Czech>%1 &lt;br /&gt;čas odemykání byl zkrácen, protože máte sadu nástrojů</Czech>
+            <Portuguese>%1 &lt;br /&gt;o tempo de arrombamento foi reduzido porque você tem um kit de ferramentas</Portuguese>
+            <Turkish>%1 &lt;br /&gt;alet takımın olduğu için kilit açma süresi azaldı</Turkish>
+        </Key>
+        <Key ID="STR_A3AU_action_lockpick_not_engineer">
+            <Original>You have to be an Engineer to start lockpicking</Original>
+            <Russian>Вам нужно быть инженером, чтобы начать взлом</Russian>
+            <German>Du musst ein Ingenieur sein, um das Schlossknacken zu starten</German>
+            <Italian>Devi essere un ingegnere per iniziare a scassinare</Italian>
+            <Spanish>Debes ser ingeniero para empezar a ganzuar</Spanish>
+            <French>Vous devez être ingénieur pour commencer le crochetage</French>
+            <Korean>자물쇠 따기를 시작하려면 엔지니어여야 합니다</Korean>
+            <Japanese>ピッキングを開始するにはエンジニアである必要があります</Japanese>
+            <Chineseimp>你必须是工程师才能开始撬锁</Chineseimp>
+            <Chinese>你必須是工程師才能開始撬鎖</Chinese>
+            <Polish>Musisz być inżynierem, aby rozpocząć otwieranie zamków</Polish>
+            <Czech>Musíte být inženýrem, abyste mohli začít odemykat</Czech>
+            <Portuguese>Você precisa ser um engenheiro para começar a arrombar fechaduras</Portuguese>
+            <Turkish>Kilit açmaya başlamak için mühendis olmalısın</Turkish>
+        </Key>
+        <Key ID="STR_A3AU_action_lockpick_not_engineer_no_lockpicks">
+            <Original>Since you're not an engineer, you need a lockpick kit to start lockpicking.</Original>
+            <Russian>Поскольку вы не инженер, вам нужен набор отмычек, чтобы начать взлом.</Russian>
+            <Korean>엔지니어가 아니기 때문에 자물쇠 따기를 시작하려면 락픽 키트가 필요합니다.</Korean>
+            <Chinesesimp>由于你不是工程师，你需要一个撬锁工具包来开始撬锁。</Chinesesimp>
+            <German>Da du kein Ingenieur bist, benötigst du ein Dietrich-Set, um mit dem Knacken zu beginnen.</German>
+            <French>Comme vous n'êtes pas ingénieur, vous avez besoin d'un kit de crochetage pour commencer le crochetage.</French>
+        </Key>
+        <Key ID="STR_A3AU_action_lockpick_tool_break">
+            <Original>Your soldiery hands aren't used to fine work. The lockpick broke. Try again.</Original>
+            <Russian>Ваши солдатские руки не привыкли к тонкой работе. Отмычка сломалась. Попробуйте снова.</Russian>
+            <Korean>당신의 군인 손은 섬세한 작업에 익숙하지 않습니다. 락픽이 부러졌습니다. 다시 시도하세요.</Korean>
+            <Chinesesimp>你的士兵之手不习惯精细的工作</Chinesesimp>
+            <German>Deine Soldatenhände sind nicht an feine Arbeiten gewöhnt. Der Dietrich ist gebrochen. Versuche es erneut.</German>
+            <French>Vos mains de soldat ne sont pas habituées à un travail de précision. La serrure a cassé. Essayez encore.</French>
+        </Key>
+    </Package>
+    <Package name="Arsenal">
+        <Key ID="STR_JNA_SCT_QUICK_EQUIP">
+            <Original>Quick Equip Loadout</Original>
+            <Russian>Быстрая экипировка</Russian>
+            <Korean>빠른 장비 로드아웃</Korean>
+            <Chinesesimp>快速装备</Chinesesimp>
+            <French>Équipement rapide</French>
+            <Turkish>Hızlı Ekipman Kuşan</Turkish>
+            </Key>
+    </Package>
+    <Package name="Assets">
+        <Key ID="STR_A3AU_Asset_LockpickKit_MultiUse">
+            <Original>Multi-use Lockpick Kit</Original>
+            <German>Mehrfacher Satz Dietriche</German>
+            <Russian>Многоразовый набор отмычек</Russian>
+            <Korean>다회용 락픽 키트</Korean>
+            <Chinesesimp>多次使用撬锁工具包</Chinesesimp>
+            <French>Kit de crochetage à usages multiples</French>
+        </Key>
+        <Key ID="STR_A3AU_Asset_LockpickKit_MultiUse_Desc">
+            <Original>This kit contains multiple lockpick tools to unlock vehicles if you're not an engineer.</Original>
+            <German>Dieser Satz enthält mehrere Dietriche, um Fahrzeuge zu entriegeln, wenn du kein Ingenieur bist.</German>
+            <Russian>Этот набор содержит несколько инструментов для вскрытия замков, чтобы открыть транспортные средства, если вы не инженер.</Russian>
+            <Korean>이 키트에는 엔지니어가 아닌 경우 차량 잠금을 해제하는 데 사용할 수 있는 여러 개의 락픽 도구가 포함되어 있습니다.</Korean>
+            <Chinesesimp>此工具包包含多个撬锁工具，用于在您不是工程师的情况下解锁车辆。</Chinesesimp>
+            <French>Ce kit contient plusieurs outils de crochetage pour déverrouiller les véhicules si vous n'êtes pas ingénieur.</French>
+        </Key>
+        <Key ID="STR_A3AU_Asset_LockpickKit_SingleUse">
+            <Original>Single-use Lockpick Kit</Original>
+            <German>Einmal-Dietrich</German>
+            <Russian>Одноразовый набор отмычек</Russian>
+            <Korean>일회용 락픽 키트</Korean>
+            <Chinesesimp>一次性撬锁工具包</Chinesesimp>
+            <French>Kit de crochetage à usage unique</French>
+        </Key>
+        <Key ID="STR_A3AU_Asset_LockpickKit_SingleUse_Desc">
+            <Original>This kit contains a single-use lockpick tool to unlock vehicles if you're not an engineer.</Original>
+            <German>Dieser Satz enthält ein einmal verwendbares Dietrich-Werkzeug, um Fahrzeuge zu entriegeln, wenn du kein Ingenieur bist.</German>
+            <Russian>Этот набор содержит одноразовый инструмент для вскрытия замков, чтобы открыть транспортные средства, если вы не инженер.</Russian>
+            <Korean>이 키트에는 엔지니어가 아닌 경우 차량 잠금을 해제하는 데 사용할 수 있는 일회용 락픽 도구가 포함되어 있습니다.</Korean>
+            <Chinesesimp>此工具包包含一个一次性撬锁工具，用于在您不是工程师的情况下解锁车辆。</Chinesesimp>
+            <French>Ce kit contient un outil de crochetage à usage unique pour déverrouiller les véhicules si vous n'êtes pas ingénieur.</French>
+        </Key>
+    </Package>
+    <Package name="CBA-settings">
+        <Key ID="STR_A3U_setting_enableInitMessages">
+            <Original>Enable Init Messages</Original>
+            <German>Initialnachrichten aktivieren</German>
+            <Russian>Включить начальные сообщения</Russian>
+            <Korean>초기 메시지 활성화</Korean>
+            <Chinesesimp>启用初始化消息</Chinesesimp>
+            <French>Activer les messages d'initialisation</French>
+        </Key>
+        <Key ID="STR_A3U_setting_enableInitMessages_desc">
+            <Original>Enable popup messages during / after client initialization relating to basic gamemode and loaded mods information.</Original>
+            <German>Popup-Nachrichten während / nach der Client-Initialisierung aktivieren, die sich auf grundlegende Spielmodi und geladene Mods beziehen.</German>
+            <Russian>Включить всплывающие сообщения во время / после инициализации клиента, относящиеся к основному игровому режиму и загруженным модам.</Russian>
+            <Korean>클라이언트 초기화 중 / 후에 기본 게임 모드 및 로드된 모드 정보와 관련된 팝업 메시지를 활성화합니다.</Korean>
+            <Chinesesimp>在客户端初始化期间/之后启用与基本游戏模式和已加载的模组信息相关的弹出消息。</Chinesesimp>
+            <French>Activer les messages contextuels pendant / après l'initialisation du client concernant le mode de jeu de base et les mods chargés.</French>
+        </Key>
+        <Key ID="STR_A3U_setting_enableIntroAnimation">
+            <Original>Enable Intro Animation</Original>
+            <German>Intro-Animation aktivieren</German>
+            <Russian>Включить вступительную анимацию</Russian>
+            <Korean>인트로 애니메이션 활성화</Korean>
+            <Chinesesimp>启用开场动画</Chinesesimp>
+            <French>Activer l'animation d'introduction</French>
+        </Key>
+        <Key ID="STR_A3U_setting_enableIntroAnimation_desc">
+            <Original>Enable orbiting camera intro animation at end of client initialization.</Original>
+            <German>Orbitierende Kamera-Intro-Animation am Ende der Client-Initialisierung aktivieren.</German>
+            <Russian>Включить анимацию вступительной камеры в конце инициализации клиента.</Russian>
+            <Korean>클라이언트 초기화가 끝날 때 궤도 카메라 인트로 애니메이션 활성화.</Korean>
+            <Chinesesimp>在客户端初始化结束时启用环绕摄像机的开场动画。</Chinesesimp>
+            <French>Activer l'animation d'introduction de la caméra orbitale à la fin de l'initialisation du client.</French>
+        </Key>
+        <Key ID="STR_A3U_setting_spawnHelperShowLocation">
+            <Original>Spawn Helper: Show Location</Original>
+            <German>Spawn-Helfer: Standort anzeigen</German>
+            <Russian>Помощник спавна: показать местоположение</Russian>
+            <Korean>스폰 헬퍼: 위치 표시</Korean>
+            <Chinesesimp>生成助手：显示位置</Chinesesimp>
+            <French>Aide à l'apparition : afficher l'emplacement</French>
+        </Key>
+        <Key ID="STR_A3U_setting_spawnHelperShowLocation_desc">
+            <Original>Render VR circle visualization at vehicle spawn helper locations outside teardown mode.</Original>
+            <German>VR-Kreisvisualisierung an den Standorten des Fahrzeug-Spawn-Helfers außerhalb des Abbaumodus rendern.</German>
+            <Russian>Отображать визуализацию круга VR в местах помощи при спавне транспортных средств вне режима разборки.</Russian>
+            <Korean>해체 모드 외부의 차량 스폰 헬퍼 위치에서 VR 원 시각화를 렌더링합니다.</Korean>
+            <Chinesesimp>在拆卸模式之外的车辆生成助手位置渲染VR圆形可视化。</Chinesesimp>
+            <French>Rendre la visualisation du cercle VR aux emplacements de l'aide à l'apparition des véhicules en dehors du mode de démontage.</French>
+        </Key>
+    </Package>
+    <Package name="Petros-reactions">
+        <Key ID="STR_A3U_Petros_reaction_damage1">
+            <Original>Ouch, that hurts!</Original>
+            <Russian>Ай, больно!</Russian>
+            <German>Aua, das tut weh!</German>
+            <Italian>Ahi, fa male!</Italian>
+            <Spanish>¡Ay, duele!</Spanish>
+            <French>Aïe, ça fait mal!</French>
+            <Korean>아야, 아파!</Korean>
+            <Japanese>痛い！</Japanese>
+            <Chinesesimp>哎哟，好痛！</Chinesesimp>
+            <Chinese>哎喲，好痛！</Chinese>
+            <Polish>Aua, to boli!</Polish>
+            <Czech>Au, to bolí!</Czech>
+            <Portuguese>Ai, dói!</Portuguese>
+            <Turkish>Ah, canım acıdı!</Turkish>
+        </Key>
+        <Key ID="STR_A3U_Petros_reaction_damage2">
+            <Original>What for?</Original>
+            <Russian>За что?</Russian>
+            <German>Wofür?</German>
+            <Italian>Per cosa?</Italian>
+            <Spanish>¿Por qué?</Spanish>
+            <French>Pour quoi ?</French>
+            <Korean>왜?</Korean>
+            <Japanese>何のために？</Japanese>
+            <Chinesesimp>为什么？</Chinesesimp>
+            <Chinese>為什麼？</Chinese>
+            <Polish>Za co?</Polish>
+            <Czech>Za co?</Czech>
+            <Portuguese>Por quê?</Portuguese>
+            <Turkish>Ne için?</Turkish>
+        </Key>
+        <Key ID="STR_A3U_Petros_reaction_damage3">
+            <Original>Oh-oh-oh!</Original>
+            <Russian>Ой-ой-ой!</Russian>
+            <German>Oh-oh-oh!</German>
+            <Italian>Oh-oh-oh!</Italian>
+            <Spanish>¡Oh-oh-oh!</Spanish>
+            <French>Oh-oh-oh!</French>
+            <Korean>오오오!</Korean>
+            <Japanese>あああ！</Japanese>
+            <Chinesesimp>哦哦哦！</Chinesesimp>
+            <Chinese>哦哦哦！</Chinese>
+            <Polish>Ojojoj!</Polish>
+            <Czech>Ojojoj!</Czech>
+            <Portuguese>Oh-oh-oh!</Portuguese>
+            <Turkish>Oh-oh-oh!</Turkish>
+        </Key>
+        <Key ID="STR_A3U_Petros_reaction_damage4">
+            <Original>That's not fair!</Original>
+            <Russian>Так нечестно!</Russian>
+            <German>Das ist nicht fair!</German>
+            <Italian>Non è giusto!</Italian>
+            <Spanish>¡No es justo!</Spanish>
+            <French>Ce n'est pas juste !</French>
+            <Korean>불공평해!</Korean>
+            <Japanese>それは不公平だ！</Japanese>
+            <Chinesesimp>这不公平！</Chinesesimp>
+            <Chinese>這不公平！</Chinese>
+            <Polish>To niesprawiedliwe!</Polish>
+            <Czech>To není fér!</Czech>
+            <Portuguese>Isso não é justo!</Portuguese>
+            <Turkish>Bu adil değil!</Turkish>
+        </Key>
+        <Key ID="STR_A3U_Petros_reaction_damage5">
+            <Original>Stop it!</Original>
+            <Russian>Прекратите!</Russian>
+            <German>Hör auf!</German>
+            <Italian>Smettila!</Italian>
+            <Spanish>¡Para!</Spanish>
+            <French>Arrêtez !</French>
+            <Korean>그만해!</Korean>
+            <Japanese>やめて！</Japanese>
+            <Chinesesimp>住手！</Chinesesimp>
+            <Chinese>住手！</Chinese>
+            <Polish>Przestań!</Polish>
+            <Czech>Přestaň!</Czech>
+            <Portuguese>Pare!</Portuguese>
+            <Turkish>Dur!</Turkish>
+        </Key>
+        <Key ID="STR_A3U_Petros_reaction_damage6">
+            <Original>I'm on your side!</Original>
+            <Russian>Я же свой!</Russian>
+            <German>Ich bin auf eurer Seite!</German>
+            <Italian>Sono dalla vostra parte!</Italian>
+            <Spanish>¡Estoy de su lado!</Spanish>
+            <French>Je suis des vôtres !</French>
+            <Korean>나는 우리 편이야!</Korean>
+            <Japanese>味方だよ！</Japanese>
+            <Chinesesimp>我是自己人！</Chinesesimp>
+            <Chinese>我是自己人！</Chinese>
+            <Polish>Jestem po waszej stronie!</Polish>
+            <Czech>Jsem na vaší straně!</Czech>
+            <Portuguese>Eu estou do seu lado!</Portuguese>
+            <Turkish>Ben sizdenim!</Turkish>
+        </Key>
+        <Key ID="STR_A3U_Petros_reaction_damage7">
+            <Original>STHAP!</Original>
+            <Russian>АСТАНАВИТЕСЬ!</Russian>
+            <German>Halt!</German>
+            <Italian>Fermati!</Italian>
+            <Spanish>¡Alto!</Spanish>
+            <French>Stop !</French>
+            <Korean>멈춰!</Korean>
+            <Japanese>止まれ！</Japanese>
+            <Chinesesimp>停下！</Chinesesimp>
+            <Chinese>停下！</Chinese>
+            <Polish>Stój!</Polish>
+            <Czech>Zastav se!</Czech>
+            <Portuguese>Pare!</Portuguese>
+            <Turkish>Dur!</Turkish>
+        </Key>
+
+        <Key ID="STR_A3U_Petros_reaction_attached1">
+            <Original>Hey, be careful, I'm not a bag!</Original>
+            <Russian>Эй, осторожнее, я не сумка!</Russian>
+            <German>Hey, vorsichtig, ich bin keine Tasche!</German>
+            <Italian>Ehi, attenzione, non sono una borsa!</Italian>
+            <Spanish>¡Oye, cuidado, no soy una bolsa!</Spanish>
+            <French>Hé, attention, je ne suis pas un sac !</French>
+            <Korean>이봐, 조심해, 나는 가방이 아니야!</Korean>
+            <Japanese>おい、気をつけて、私はカバンじゃないぞ！</Japanese>
+            <Chinesesimp>嘿，小心点，我不是袋子！</Chinesesimp>
+            <Chinese>嘿，小心點，我不是袋子！</Chinese>
+            <Polish>Hej, ostrożnie, nie jestem torbą!</Polish>
+            <Czech>Hej, opatrně, nejsem taška!</Czech>
+            <Portuguese>Ei, cuidado, não sou uma bolsa!</Portuguese>
+            <Turkish>Hey, dikkat et, ben çanta değilim!</Turkish>
+        </Key>
+        <Key ID="STR_A3U_Petros_reaction_attached2">
+            <Original>Where are you dragging me? I'm a general!</Original>
+            <Russian>Куда потащили? Я вообще-то генерал!</Russian>
+            <German>Wohin schleppst du mich? Ich bin ein General!</German>
+            <Italian>Dove mi stai trascinando? Sono un generale!</Italian>
+            <Spanish>¿A dónde me arrastras? ¡Soy un general!</Spanish>
+            <French>Où est-ce que tu me traînes ? Je suis un général !</French>
+            <Korean>어디로 끌고 가는 거야? 나는 장군이라고!</Korean>
+            <Japanese>どこに引きずっているんだ？私は将軍だ！</Japanese>
+            <Chinesesimp>你要把我拖到哪里？我是将军！</Chinesesimp>
+            <Chinese>你要把我拖到哪裡？我是將軍！</Chinese>
+            <Polish>Dokąd mnie ciągniesz? Jestem generałem!</Polish>
+            <Czech>Kam mě táhneš? Jsem generál!</Czech>
+            <Portuguese>Onde você está me arrastando? Sou um general!</Portuguese>
+            <Turkish>Beni nereye sürüklüyorsun? Ben bir generalim!</Turkish>
+        </Key>
+        <Key ID="STR_A3U_Petros_reaction_attached3">
+            <Original>These bureaucrats again...</Original>
+            <Russian>Опять эти бюрократы...</Russian>
+            <German>Schon wieder diese Bürokraten...</German>
+            <Italian>Ancora questi burocrati...</Italian>
+            <Spanish>Otra vez estos burócratas...</Spanish>
+            <French>Encore ces bureaucrates...</French>
+            <Korean>또 이 관료들...</Korean>
+            <Japanese>またこれらの官僚か...</Japanese>
+            <Chinesesimp>又是这些官僚...</Chinesesimp>
+            <Chinese>又是這些官僚...</Chinese>
+            <Polish>Znowu ci biurokraci...</Polish>
+            <Czech>Zase ti byrokrati...</Czech>
+            <Portuguese>Outra vez esses burocratas...</Portuguese>
+            <Turkish>Yine bu bürokratlar...</Turkish>
+        </Key>
+        <Key ID="STR_A3U_Petros_reaction_attached4">
+            <Original>Don't drop me, or the headquarters will fall apart!</Original>
+            <Russian>Не урони, а то штаб рассыплется!</Russian>
+            <German>Lass mich nicht fallen, sonst fällt das Hauptquartier auseinander!</German>
+            <Italian>Non lasciarmi cadere, o il quartier generale andrà in pezzi!</Italian>
+            <Spanish>No me dejes caer, o el cuartel general se desmoronará!</Spanish>
+            <French>Ne me laisse pas tomber, sinon le quartier général s'effondrera !</French>
+            <Korean>떨어뜨리지 마, 본부가 무너질 거야!</Korean>
+            <Japanese>落とすなよ、本部が崩壊するぞ！</Japanese>
+            <Chinesesimp>别摔了我，否则总部会散架的！</Chinesesimp>
+            <Chinese>別摔了我，否則總部會散架的！</Chinese>
+            <Polish>Nie upuść mnie, bo kwatera główna się rozpadnie!</Polish>
+            <Czech>Nepusť mě, nebo se velitelství rozpadne!</Czech>
+            <Portuguese>Não me derrube, ou o quartel-general vai desmoronar!</Portuguese>
+            <Turkish>Düşürme beni, yoksa karargah dağılır!</Turkish>
+        </Key>
+        <Key ID="STR_A3U_Petros_reaction_attached5">
+            <Original>Put me down!</Original>
+            <Russian>Опусти меня!</Russian>
+            <German>Setz mich ab!</German>
+            <Italian>Mettimi giù!</Italian>
+            <Spanish>¡Bájame!</Spanish>
+            <French>Pose-moi !</French>
+            <Korean>내려놔!</Korean>
+            <Japanese>降ろして！</Japanese>
+            <Chinesesimp>放我下来！</Chinesesimp>
+            <Chinese>放我下來！</Chinese>
+            <Polish>Postaw mnie!</Polish>
+            <Czech>Polož mě!</Czech>
+            <Portuguese>Me coloca no chão!</Portuguese>
+            <Turkish>Beni yere indir!</Turkish>
+        </Key>
+        <Key ID="STR_A3U_Petros_reaction_attached6">
+            <Original>AAAAAHHH</Original>
+            <Russian>AAAAAAAAA!</Russian>
+        </Key>
+        <Key ID="STR_A3U_Petros_reaction_attached7">
+            <Original>Stop tickling me!</Original>
+            <Russian>Перестань меня щекотать!</Russian>
+            <German>Hör auf mich zu kitzeln!</German>
+            <Italian>Smettila di farmi il solletico!</Italian>
+            <Spanish>¡Deja de hacerme cosquillas!</Spanish>
+            <French>Arrête de me chatouiller !</French>
+            <Korean>간지럽히지 마!</Korean>
+            <Japanese>くすぐるな！</Japanese>
+            <Chinesesimp>别挠我痒痒！</Chinesesimp>
+            <Chinese>別撓我癢癢！</Chinese>
+            <Polish>Przestań mnie łaskotać!</Polish>
+            <Czech>Přestaň mě lechtat!</Czech>
+            <Portuguese>Pare de me fazer cócegas!</Portuguese>
+            <Turkish>Beni gıdıklamayı kes!</Turkish>
+        </Key>
+        <Key ID="STR_A3U_Petros_reaction_attached8">
+            <Original>:}</Original>
+        </Key>
+        <Key ID="STR_A3U_Petros_reaction_attached9">
+            <Original>UwU</Original>
+        </Key>
+
+        <Key ID="STR_A3U_Petros_reaction_detached1">
+            <Original>Phew, finally on the ground.</Original>
+            <Russian>Фух, наконец-то на земле.</Russian>
+            <German>Puh, endlich auf dem Boden.</German>
+            <Italian>Uff, finalmente a terra.</Italian>
+            <Spanish>Uf, por fin en el suelo.</Spanish>
+            <French>Ouf, enfin sur le sol.</French>
+            <Korean>휴, 드디어 땅이다.</Korean>
+            <Japanese>ふぅ、やっと地面だ。</Japanese>
+            <Chinesesimp>呼，终于落地了。</Chinesesimp>
+            <Chinese>呼，終於落地了。</Chinese>
+            <Polish>Uff, w końcu na ziemi.</Polish>
+            <Czech>Uf, konečně na zemi.</Czech>
+            <Portuguese>Ufa, finalmente no chão.</Portuguese>
+            <Turkish>Oh be, sonunda yerde.</Turkish>
+        </Key>
+        <Key ID="STR_A3U_Petros_reaction_detached2">
+            <Original>So, where's my map?</Original>
+            <Russian>Так, где моя карта?</Russian>
+            <German>Also, wo ist meine Karte?</German>
+            <Italian>Allora, dov'è la mia mappa?</Italian>
+            <Spanish>Bueno, ¿dónde está mi mapa?</Spanish>
+            <French>Bon, où est ma carte ?</French>
+            <Korean>자, 내 지도 어디 있지?</Korean>
+            <Japanese>さて、私の地図はどこだ？</Japanese>
+            <Chinesesimp>那么，我的地图呢？</Chinesesimp>
+            <Chinese>那麼，我的地圖呢？</Chinese>
+            <Polish>Więc, gdzie moja mapa?</Polish>
+            <Czech>Tak, kde je moje mapa?</Czech>
+            <Portuguese>Então, onde está meu mapa?</Portuguese>
+            <Turkish>Evet, haritam nerede?</Turkish>
+        </Key>
+        <Key ID="STR_A3U_Petros_reaction_detached3">
+            <Original>Not a bad ride.</Original>
+            <Russian>Неплохо меня прокатили.</Russian>
+            <German>Gar keine schlechte Fahrt.</German>
+            <Italian>Bel giro, non male.</Italian>
+            <Spanish>Buen paseo.</Spanish>
+            <French>Pas mauvais comme balade.</French>
+            <Korean>나쁘지 않은 이동이었어.</Korean>
+            <Japanese>悪くない乗り心地だった。</Japanese>
+            <Chinesesimp>兜风不错。</Chinesesimp>
+            <Chinese>兜風不錯。</Chinese>
+            <Polish>Niezła przejażdżka.</Polish>
+            <Czech>Dobrá jízda.</Czech>
+            <Portuguese>Não foi um mau passeio.</Portuguese>
+            <Turkish>Fena bir yolculuk değildi.</Turkish>
+        </Key>
+        <Key ID="STR_A3U_Petros_reaction_detached4">
+            <Original>My legs have gone numb.</Original>
+            <Russian>Ноги затекли.</Russian>
+            <German>Meine Beine sind eingeschlafen.</German>
+            <Italian>Mi si sono addormentate le gambe.</Italian>
+            <Spanish>Se me han dormido las piernas.</Spanish>
+            <French>J'ai les jambes engourdies.</French>
+            <Korean>다리가 저렸어.</Korean>
+            <Japanese>足がしびれた。</Japanese>
+            <Chinesesimp>我的腿麻了。</Chinesesimp>
+            <Chinese>我的腿麻了。</Chinese>
+            <Polish>Zdrętwiały mi nogi.</Polish>
+            <Czech>Ztuhly mi nohy.</Czech>
+            <Portuguese>Minhas pernas ficaram dormentes.</Portuguese>
+            <Turkish>Bacaklarım uyuştu.</Turkish>
+        </Key>
+        <Key ID="STR_A3U_Petros_reaction_detached5">
+            <Original>Finally, I can stretch.</Original>
+            <Russian>Наконец-то можно размяться.</Russian>
+            <German>Endlich kann ich mich strecken.</German>
+            <Italian>Finalmente posso stirarmi.</Italian>
+            <Spanish>Por fin puedo estirarme.</Spanish>
+            <French>Enfin, je peux m'étirer.</French>
+            <Korean>드디어 몸을 풀 수 있겠다.</Korean>
+            <Japanese>やっとストレッチできる。</Japanese>
+            <Chinesesimp>终于可以伸展一下了。</Chinesesimp>
+            <Chinese>終於可以伸展一下了。</Chinese>
+            <Polish>Wreszcie mogę się rozprostować.</Polish>
+            <Czech>Konečně se můžu protáhnout.</Czech>
+            <Portuguese>Finalmente posso me alongar.</Portuguese>
+            <Turkish>Sonunda esneyebilirim.</Turkish>
+        </Key>
+        <Key ID="STR_A3U_Petros_reaction_detached6">
+            <Original>And pull my trousers up...please.</Original>
+            <Russian>И портки мне подтяни...пожалуйста</Russian>
+            <German>Und zieh mir meine Hose hoch... bitte.</German>
+            <Italian>E tirarmi su i pantaloni... per favore.</Italian>
+            <Spanish>Y súbeme los pantalones... por favor.</Spanish>
+            <French>Et remonte mon pantalon... s'il te plaît.</French>
+            <Korean>그리고 내 바지 좀 올려줘... 제발.</Korean>
+            <Japanese>そしてズボンを上げて...お願い。</Japanese>
+            <Chinesesimp>把我的裤子提起来...拜托了。</Chinesesimp>
+            <Chinese>把我的褲子提起來...拜託了。</Chinese>
+            <Polish>I podciągnij mi spodnie... proszę.</Polish>
+            <Czech>A vytáhni mi kalhoty... prosím.</Czech>
+            <Portuguese>E puxe minhas calças para cima... por favor.</Portuguese>
+            <Turkish>Ve pantolonumu çek... lütfen.</Turkish>
+        </Key>
+
+        <Key ID="STR_A3U_Petros_revival_zombie">
+            <Original>Braaaaainsss....</Original>
+            <Russian>Мозгииииии....</Russian>
+            <German>Braaaaainsss....</German>
+            <Italian>Braaaaainsss....</Italian>
+            <Spanish>Braaaaainsss....</Spanish>
+            <French>Braaaaainsss....</French>
+            <Korean>브레에에에에에에인즈....</Korean>
+            <Japanese>ブレエエエエインズ....</Japanese>
+            <Chinesesimp>脑脑脑....</Chinesesimp>
+            <Chinese>腦腦腦....</Chinese>
+            <Polish>Braaaaainsss....</Polish>
+            <Czech>Braaaaainsss....</Czech>
+            <Portuguese>Braaaaainsss....</Portuguese>
+            <Turkish>Beyiiiiin....</Turkish>
+        </Key>
+    
+        <Key ID="STR_A3U_Petros_party_start">
+            <Original>Let's get this party going!</Original>
+            <Russian>Погнали вечеринку!</Russian>
+            <German>Lasst uns diese Party starten!</German>
+            <Italian>Diamo inizio alla festa!</Italian>
+            <Spanish>¡Que comience la fiesta!</Spanish>
+            <French>Que la fête commence !</French>
+            <Korean>파티를 시작하자!</Korean>
+            <Japanese>パーティーを始めよう！</Japanese>
+            <Chinesesimp>让我们开始派对吧！</Chinesesimp>
+            <Chinese>讓我們開始派對吧！</Chinese>
+            <Polish>Zacznijmy tę imprezę!</Polish>
+            <Czech>Pojďme rozjet tuhle párty!</Czech>
+            <Portuguese>Vamos começar esta festa!</Portuguese>
+            <Turkish>Parti başlasın!</Turkish>
+        </Key>
+
+        <Key ID="STR_A3U_Petros_strobe_enable">
+            <Original>Strobe enabled! Let's party!</Original>
+            <Russian>Стробоскоп включён! Вечеринка продолжается!</Russian>
+            <German>Strobe aktiviert! Lasst uns feiern!</German>
+            <Italian>Stroboscopio attivato! Festeggiamo!</Italian>
+            <Spanish>¡Estroboscopio activado! ¡A celebrar!</Spanish>
+            <French>Stroboscope activé ! Fêtons ça !</French>
+            <Korean>스트로브 켜짐! 파티 가자!</Korean>
+            <Japanese>ストロボオン！パーティーだ！</Japanese>
+            <Chinesesimp>闪光灯已启用！派对继续！</Chinesesimp>
+            <Chinese>閃光燈已啟用！派對繼續！</Chinese>
+            <Polish>Stroboskop włączony! Imprezujemy!</Polish>
+            <Czech>Stroboskop zapnut! Pojďme párty!</Czech>
+            <Portuguese>Estroboscópio ativado! Vamos festejar!</Portuguese>
+            <Turkish>Stroboskop açıldı! Parti başlasın!</Turkish>
+        </Key>
+    
+        <Key ID="STR_A3U_Petros_strobe_disable">
+            <Original>Strobe disabled. Stay safe.</Original>
+            <Russian>Стробоскоп выключен. Берегите зрение.</Russian>
+            <German>Strobe deaktiviert. Bleibt sicher.</German>
+            <Italian>Stroboscopio disattivato. State attenti.</Italian>
+            <Spanish>Estroboscopio desactivado. Cuídense.</Spanish>
+            <French>Stroboscope désactivé. Restez prudents.</French>
+            <Korean>스트로브 꺼짐. 안전하게.</Korean>
+            <Japanese>ストロボオフ。安全に。</Japanese>
+            <Chinesesimp>闪光灯已关闭。注意安全。</Chinesesimp>
+            <Chinese>閃光燈已關閉。注意安全。</Chinese>
+            <Polish>Stroboskop wyłączony. Uważajcie na siebie.</Polish>
+            <Czech>Stroboskop vypnut. Buďte v bezpečí.</Czech>
+            <Portuguese>Estroboscópio desativado. Fiquem seguros.</Portuguese>
+            <Turkish>Stroboskop kapandı. Dikkatli olun.</Turkish>
+        </Key>
+    
+        <Key ID="STR_A3U_Petros_strobe_warning">
+            <Original>EPILEPSY WARNING, 10 seconds to look away.</Original>
+            <Russian>ВНИМАНИЕ ЭПИЛЕПСИЯ, 10 секунд, чтобы отвернуться.</Russian>
+            <German>EPILEPSIE-WARNUNG, 10 Sekunden zum Wegschauen.</German>
+            <Italian>ATTENZIONE EPILESSIA, 10 secondi per distogliere lo sguardo.</Italian>
+            <Spanish>ADVERTENCIA DE EPILEPSIA, 10 segundos para apartar la mirada.</Spanish>
+            <French>ATTENTION ÉPILEPSIE, 10 secondes pour détourner le regard.</French>
+            <Korean>간질 경고, 10초 동안 시선을 돌리세요.</Korean>
+            <Japanese>てんかん注意、10秒間目をそらしてください。</Japanese>
+            <Chinesesimp>癫痫警告，10秒内移开视线。</Chinesesimp>
+            <Chinese>癲癇警告，10秒內移開視線。</Chinese>
+            <Polish>OSTRZEŻENIE EPILEPSJA, 10 sekund na odwrócenie wzroku.</Polish>
+            <Czech>UPOZORNĚNÍ NA EPILEPSII, 10 sekund na odvrácení zraku.</Czech>
+            <Portuguese>AVISO DE EPILEPSIA, 10 segundos para desviar o olhar.</Portuguese>
+            <Turkish>EPİLEPSİ UYARISI, bakışları çevirmek için 10 saniye.</Turkish>
+        </Key>
+    
+        <Key ID="STR_A3U_Petros_spook_boo">
+            <Original>Booooo</Original>
+            <Russian>Бууууу</Russian>
+            <German>Buuuuuh</German>
+            <Italian>Buuuuuh</Italian>
+            <Spanish>Buuuuuh</Spanish>
+            <French>Bouuuuuh</French>
+            <Korean>부우우우</Korean>
+            <Japanese>ブーーー</Japanese>
+            <Chinesesimp>呜～～</Chinesesimp>
+            <Chinese>嗚～～</Chinese>
+            <Polish>Buuuuuh</Polish>
+            <Czech>Buuuuuh</Czech>
+            <Portuguese>Buuuuuh</Portuguese>
+            <Turkish>Buuuuuh</Turkish>
+        </Key>
+    
+        <Key ID="STR_A3U_Petros_moveHQ_phrase1">
+            <Original>Work again? :|</Original>
+            <Russian>Опять работа? :|</Russian>
+            <German>Schon wieder Arbeit? :|</German>
+            <Italian>Di nuovo al lavoro? :|</Italian>
+            <Spanish>¿Otra vez a trabajar? :|</Spanish>
+            <French>Encore du travail ? :|</French>
+            <Korean>또 일이야? :|</Korean>
+            <Japanese>また仕事か？ :|</Japanese>
+            <Chinesesimp>又要工作？ :|</Chinesesimp>
+            <Chinese>又要工作？ :|</Chinese>
+            <Polish>Znowu praca? :|</Polish>
+            <Czech>Zase práce? :|</Czech>
+            <Portuguese>Trabalho de novo? :|</Portuguese>
+            <Turkish>Yine iş mi? :|</Turkish>
+        </Key>
+        <Key ID="STR_A3U_Petros_moveHQ_phrase2">
+            <Original>Packing boxes again?</Original>
+            <Russian>Снова собирать коробки?</Russian>
+            <German>Schon wieder Kisten packen?</German>
+            <Italian>Ancora a imballare scatole?</Italian>
+            <Spanish>¿Otra vez a empacar cajas?</Spanish>
+            <French>Encore à emballer des cartons ?</French>
+            <Korean>또 상자 싸야 해?</Korean>
+            <Japanese>また箱詰めか？</Japanese>
+            <Chinesesimp>又要打包箱子？</Chinesesimp>
+            <Chinese>又要打包箱子？</Chinese>
+            <Polish>Znowu pakować pudła?</Polish>
+            <Czech>Zase balit krabice?</Czech>
+            <Portuguese>Empacotar caixas de novo?</Portuguese>
+            <Turkish>Yine kutuları mı topluyoruz?</Turkish>
+        </Key>
+        <Key ID="STR_A3U_Petros_moveHQ_phrase3">
+            <Original>Just pick an interesting place.</Original>
+            <Russian>Только выбери место поинтереснее.</Russian>
+            <German>Such dir einfach einen interessanten Ort aus.</German>
+            <Italian>Scegli un posto interessante.</Italian>
+            <Spanish>Elige un lugar interesante.</Spanish>
+            <French>Choisis un endroit intéressant.</French>
+            <Korean>그냥 재미있는 장소를 골라.</Korean>
+            <Japanese>面白い場所を選んでくれ。</Japanese>
+            <Chinesesimp>选个有趣的地方吧。</Chinesesimp>
+            <Chinese>選個有趣的地方吧。</Chinese>
+            <Polish>Wybierz ciekawe miejsce.</Polish>
+            <Czech>Vyber zajímavé místo.</Czech>
+            <Portuguese>Escolha um lugar interessante.</Portuguese>
+            <Turkish>Sadece ilginç bir yer seç.</Turkish>
+        </Key>
+        <Key ID="STR_A3U_Petros_moveHQ_phrase4">
+            <Original>Please don't stuff me in a box again (</Original>
+            <Russian>Пожалуйста, не запихивай меня снова в коробку (</Russian>
+            <German>Bitte stopf mich nicht wieder in eine Kiste (</German>
+            <Italian>Per favore, non rimettermi in una scatola (</Italian>
+            <Spanish>Por favor, no me vuelvas a meter en una caja (</Spanish>
+            <French>S'il te plaît, ne me remets pas dans une boîte (</French>
+            <Korean>제발 나를 또 상자에 넣지 마 (</Korean>
+            <Japanese>もう箱に詰めないでくれ (</Japanese>
+            <Chinesesimp>请别再把我塞进箱子里 (</Chinesesimp>
+            <Chinese>請別再把我塞進箱子裡 (</Chinese>
+            <Polish>Proszę, nie pakuj mnie znowu do pudła (</Polish>
+            <Czech>Prosím, nestrkej mě zase do krabice (</Czech>
+            <Portuguese>Por favor, não me enfie de novo numa caixa (</Portuguese>
+            <Turkish>Lütfen beni tekrar kutuya tıkma (</Turkish>
+        </Key>
+    
+        <Key ID="STR_A3U_Petros_buildHQ_party">
+            <Original>WOAH, THE PARTY HAS MOVED, GUYS!</Original>
+            <Russian>ОПА, ВЕЧЕРИНКА ПЕРЕХАЛА, РЕБЯТА!</Russian>
+            <German>WOAH, DIE PARTY IST UMGEZOGEN, LEUTE!</German>
+            <Italian>WOAH, LA FESTA SI È SPOSTATA, RAGAZZI!</Italian>
+            <Spanish>¡WOAH, LA FIESTA SE HA MOVIDO, CHICOS!</Spanish>
+            <French>WOAH, LA FÊTE A DÉMÉNAGÉ, LES GARS !</French>
+            <Korean>워우, 파티가 옮겨갔어, 여러분!</Korean>
+            <Japanese>ワオ、パーティーが移動したぞ、みんな！</Japanese>
+            <Chinesesimp>哇哦，派对搬地方了，伙计们！</Chinesesimp>
+            <Chinese>哇哦，派對搬地方了，夥計們！</Chinese>
+            <Polish>ŁAŁ, IMPREZA SIĘ PRZEPROWADZIŁA, ZAŁOGA!</Polish>
+            <Czech>WOW, PÁRTY SE PŘESTĚHOVALA, LIDI!</Czech>
+            <Portuguese>UAU, A FESTA MUDOU DE LUGAR, PESSOAL!</Portuguese>
+            <Turkish>VAY, PARTİ TAŞINDI, ARKADAŞLAR!</Turkish>
+        </Key>
+    
+        <Key ID="STR_A3U_Petros_buildHQ_phrase1">
+            <Original>Oh, a new district! We should open a coffee shop.</Original>
+            <Russian>О, новый район! Надо бы кофейню открыть.</Russian>
+            <German>Oh, ein neuer Bezirk! Wir sollten ein Café eröffnen.</German>
+            <Italian>Oh, un nuovo quartiere! Dovremmo aprire un bar.</Italian>
+            <Spanish>Oh, ¡un nuevo distrito! Deberíamos abrir una cafetería.</Spanish>
+            <French>Oh, un nouveau quartier ! On devrait ouvrir un café.</French>
+            <Korean>오, 새로운 지역! 커피숍을 열어야겠어.</Korean>
+            <Japanese>おお、新しい地区だ！カフェを開くべきだ。</Japanese>
+            <Chinesesimp>哦，新区域！我们该开家咖啡店。</Chinesesimp>
+            <Chinese>哦，新區域！我們該開家咖啡店。</Chinese>
+            <Polish>O, nowa dzielnica! Powinniśmy otworzyć kawiarnię.</Polish>
+            <Czech>Oh, nová čtvrť! Měli bychom otevřít kavárnu.</Czech>
+            <Portuguese>Oh, um novo distrito! Deveríamos abrir um café.</Portuguese>
+            <Turkish>Oh, yeni bir bölge! Bir kafe açmalıyız.</Turkish>
+        </Key>
+        <Key ID="STR_A3U_Petros_buildHQ_phrase2">
+            <Original>HQ moved. Do I have to unpack boxes again?</Original>
+            <Russian>Штаб переехал. Опять мне коробки распаковывать?</Russian>
+            <German>HQ umgezogen. Muss ich wieder Kisten auspacken?</German>
+            <Italian>Quartier generale spostato. Devo di nuovo disimballare scatole?</Italian>
+            <Spanish>Cuartel general trasladado. ¿Tengo que desempacar cajas otra vez?</Spanish>
+            <French>QG déplacé. Je dois encore déballer des cartons ?</French>
+            <Korean>본부가 이사했어. 또 상자 풀어야 해?</Korean>
+            <Japanese>司令部が移った。また箱を開けるのか？</Japanese>
+            <Chinesesimp>总部搬了。我又要拆箱子？</Chinesesimp>
+            <Chinese>總部搬了。我又要拆箱子？</Chinese>
+            <Polish>Dowództwo przeniesione. Znowu mam rozpakowywać pudła?</Polish>
+            <Czech>Velitelství se přestěhovalo. Mám zase rozbalovat krabice?</Czech>
+            <Portuguese>QG mudou. Tenho que desfazer as caixas de novo?</Portuguese>
+            <Turkish>Karargah taşındı. Yine kutuları mı açacağım?</Turkish>
+        </Key>
+        <Key ID="STR_A3U_Petros_buildHQ_phrase3">
+            <Original>Good spot, hopefully the enemy won't find us...</Original>
+            <Russian>Хорошее место, враги не найдут... надеюсь.</Russian>
+            <German>Guter Ort, hoffentlich finden uns die Feinde nicht...</German>
+            <Italian>Bel posto, speriamo che i nemici non ci trovino...</Italian>
+            <Spanish>Buen lugar, espero que los enemigos no nos encuentren...</Spanish>
+            <French>Bon endroit, j'espère que les ennemis ne nous trouveront pas...</French>
+            <Korean>좋은 장소야, 적들이 우리를 못 찾길...</Korean>
+            <Japanese>いい場所だ、敵に見つからないといいが…</Japanese>
+            <Chinesesimp>好地方，希望敌人找不到我们……</Chinesesimp>
+            <Chinese>好地方，希望敵人找不到我們……</Chinese>
+            <Polish>Dobre miejsce, oby wrogowie nas nie znaleźli...</Polish>
+            <Czech>Dobré místo, snad nás nepřítel nenajde...</Czech>
+            <Portuguese>Bom lugar, espero que os inimigos não nos encontrem...</Portuguese>
+            <Turkish>İyi bir yer, umarım düşman bizi bulamaz...</Turkish>
+        </Key>
+
+        <Key ID="STR_A3U_Petros_lootbox_launch1">
+            <Original>Oh... there it goes...</Original>
+            <Russian>Ой... полетела...</Russian>
+            <German>Oh... da fliegt es...</German>
+            <Italian>Oh... eccolo che vola...</Italian>
+            <Spanish>Oh... ahí va...</Spanish>
+            <French>Oh... ça y est...</French>
+            <Korean>오... 저기 간다...</Korean>
+            <Japanese>おっ…飛んでった…</Japanese>
+            <Chinesesimp>哦...它飞走了...</Chinesesimp>
+            <Chinese>哦...它飛走了...</Chinese>
+            <Polish>Och... leci...</Polish>
+            <Czech>Ó... letí...</Czech>
+            <Portuguese>Oh... lá vai ele...</Portuguese>
+            <Turkish>Oh... işte gidiyor...</Turkish>
+        </Key>
+        
+        <Key ID="STR_A3U_Petros_lootbox_launch2">
+            <Original>Whoops! Should've held it tighter.</Original>
+            <Russian>Упс! Надо было держать покрепче.</Russian>
+            <German>Hoppla! Hätte es fester halten sollen.</German>
+            <Italian>Ops! Avrei dovuto tenerlo più stretto.</Italian>
+            <Spanish>¡Ups! Debí haberlo sujetado mejor.</Spanish>
+            <French>Oups ! J'aurais dû le tenir plus fort.</French>
+            <Korean>이런! 꽉 잡을 걸 그랬어.</Korean>
+            <Japanese>おっと！もっとしっかり持つべきだった。</Japanese>
+            <Chinesesimp>哎哟！应该抓紧点的。</Chinesesimp>
+            <Chinese>哎喲！應該抓緊點的。</Chinese>
+            <Polish>Ups! Powinienem trzymać mocniej.</Polish>
+            <Czech>Jejda! Měl jsem to držet pevněji.</Czech>
+            <Portuguese>Ops! Devia ter segurado com mais força.</Portuguese>
+            <Turkish>Hop! Daha sıkı tutmalıydım.</Turkish>
+        </Key>
+        
+        <Key ID="STR_A3U_Petros_lootbox_launch3">
+            <Original>Up, up and away!</Original>
+            <Russian>Вверх, вверх и вдаль!</Russian>
+            <German>Hoch, hoch und davon!</German>
+            <Italian>Su, su e via!</Italian>
+            <Spanish>¡Arriba, arriba y lejos!</Spanish>
+            <French>En haut, en haut et au loin !</French>
+            <Korean>위로, 위로, 저 멀리!</Korean>
+            <Japanese>上へ、上へ、そして彼方へ！</Japanese>
+            <Chinesesimp>向上，向上，飞走了！</Chinesesimp>
+            <Chinese>向上，向上，飛走了！</Chinese>
+            <Polish>W górę, w górę i daleko!</Polish>
+            <Czech>Nahoru, nahoru a pryč!</Czech>
+            <Portuguese>Para cima, para cima e longe!</Portuguese>
+            <Turkish>Yukarı, yukarı ve uzağa!</Turkish>
+        </Key>
+        
+        <Key ID="STR_A3U_Petros_arsenal_warning1a">
+            <Original>Oh-oh!</Original>
+            <Russian>Ой-ой!</Russian>
+            <German>Oh-oh!</German>
+            <Italian>Oh-oh!</Italian>
+            <Spanish>¡Oh-oh!</Spanish>
+            <French>Oh-oh !</French>
+            <Korean>오-오!</Korean>
+            <Japanese>おっと！</Japanese>
+            <Chinesesimp>哦哦！</Chinesesimp>
+            <Chinese>哦哦！</Chinese>
+            <Polish>O-o!</Polish>
+            <Czech>Oh-oh!</Czech>
+            <Portuguese>Oh-oh!</Portuguese>
+            <Turkish>O-oh!</Turkish>
+        </Key>
+        
+        <Key ID="STR_A3U_Petros_arsenal_warning1b">
+            <Original>That's too much!</Original>
+            <Russian>Это слишком много!</Russian>
+            <German>Das ist zu viel!</German>
+            <Italian>È troppo!</Italian>
+            <Spanish>¡Es demasiado!</Spanish>
+            <French>C'est trop !</French>
+            <Korean>그건 너무 많아!</Korean>
+            <Japanese>それは多すぎる！</Japanese>
+            <Chinesesimp>这太多了！</Chinesesimp>
+            <Chinese>這太多了！</Chinese>
+            <Polish>To za dużo!</Polish>
+            <Czech>To je příliš mnoho!</Czech>
+            <Portuguese>É demais!</Portuguese>
+            <Turkish>Bu çok fazla!</Turkish>
+        </Key>
+        
+        <Key ID="STR_A3U_Petros_arsenal_warning1c">
+            <Original>Oopsie daisy!</Original>
+            <Russian>Ой-ой-ой!</Russian>
+            <German>Hoppla!</German>
+            <Italian>Ops!</Italian>
+            <Spanish>¡Uy!</Spanish>
+            <French>Oups !</French>
+            <Korean>어머나!</Korean>
+            <Japanese>おっとっと！</Japanese>
+            <Chinesesimp>哎呀！</Chinesesimp>
+            <Chinese>哎呀！</Chinese>
+            <Polish>Ojej!</Polish>
+            <Czech>Jéje!</Czech>
+            <Portuguese>Opa!</Portuguese>
+            <Turkish>Hoppala!</Turkish>
+        </Key>
+        
+        <Key ID="STR_A3U_Petros_arsenal_warning2a">
+            <Original>GET AWAY! IT'S GONNA BLOW!</Original>
+            <Russian>УХОДИТЕ! СЕЙЧАС РВАНЁТ!</Russian>
+            <German>WEG! ES WIRD EXPLODIEREN!</German>
+            <Italian>ALLONTANATEVI! STA PER ESPLODERE!</Italian>
+            <Spanish>¡ALÉJENSE! ¡VA A EXPLOTAR!</Spanish>
+            <French>ÉLOIGNEZ-VOUS ! ÇA VA EXPLOSER !</French>
+            <Korean>비켜! 터질 거야!</Korean>
+            <Japanese>逃げて！爆発する！</Japanese>
+            <Chinesesimp>快走！要爆炸了！</Chinesesimp>
+            <Chinese>快走！要爆炸了！</Chinese>
+            <Polish>ODSUŃCIE SIĘ! ZARAZ WYBUCHNIE!</Polish>
+            <Czech>USTOUPIT! VYBUCHNE TO!</Czech>
+            <Portuguese>AFASTEM-SE! VAI EXPLODIR!</Portuguese>
+            <Turkish>UZAKLAŞIN! PATLAYACAK!</Turkish>
+        </Key>
+        
+        <Key ID="STR_A3U_Petros_arsenal_warning2b">
+            <Original>RUN! IT'S GONNA BURST!</Original>
+            <Russian>БЕГИТЕ! СЕЙЧАС ВЗОРВЁТСЯ!</Russian>
+            <German>LAUFT! ES WIRD BERSTEN!</German>
+            <Italian>CORRETE! STA PER SCOPPIARE!</Italian>
+            <Spanish>¡CORRAN! ¡VA A REVENTAR!</Spanish>
+            <French>COURREZ ! ÇA VA ÉCLATER !</French>
+            <Korean>달려! 터질 거야!</Korean>
+            <Japanese>走れ！破裂する！</Japanese>
+            <Chinesesimp>快跑！要炸了！</Chinesesimp>
+            <Chinese>快跑！要炸了！</Chinese>
+            <Polish>BIEGAĆ! ZARAZ WYBUCHNIE!</Polish>
+            <Czech>UTEČ! VYBUCHNE TO!</Czech>
+            <Portuguese>CORRAM! VAI EXPLODIR!</Portuguese>
+            <Turkish>KAÇIN! PATLAYACAK!</Turkish>
+        </Key>
+        
+        <Key ID="STR_A3U_Petros_arsenal_warning2c">
+            <Original>DANGER! EXPLOSION IMMINENT!</Original>
+            <Russian>ОПАСНО! ВЗРЫВ НЕИЗБЕЖЕН!</Russian>
+            <German>GEFAHR! EXPLOSION DROHT!</German>
+            <Italian>PERICOLO! ESPLOSIONE IMMINENTE!</Italian>
+            <Spanish>¡PELIGRO! ¡EXPLOSIÓN INMINENTE!</Spanish>
+            <French>DANGER ! EXPLOSION IMMINENTE !</French>
+            <Korean>위험! 곧 터진다!</Korean>
+            <Japanese>危険！爆発は目前！</Japanese>
+            <Chinesesimp>危险！即将爆炸！</Chinesesimp>
+            <Chinese>危險！即將爆炸！</Chinese>
+            <Polish>NIEBEZPIECZEŃSTWO! EKSPLOZJA NIEUCHRONNA!</Polish>
+            <Czech>NEBEZPEČÍ! VÝBUCH HROZÍ!</Czech>
+            <Portuguese>PERIGO! EXPLOSÃO IMINENTE!</Portuguese>
+            <Turkish>TEHLİKE! PATLAMA YAKIN!</Turkish>
+        </Key>
+    </Package>
+</Project>

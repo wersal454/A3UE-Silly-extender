@@ -1,5 +1,5 @@
-name = "A3 Antistasi Ultimate Extender example";
-author = "A3-Antistasi dev team, A3-Antistasi Ultimate dev team";
-tooltip = "Antistasi Ultimate Extender example";
+name = "A3UE-SILLY-EXTENDER";
+author = "wersal";
+tooltip = "Antistasi Ultimate Extender Silly extender";
 actionName = "GitHub";
-action = "https://github.com/Westalgie/A3UExtender"
+action = "https://github.com/wersal454/A3UE-Silly-extender"

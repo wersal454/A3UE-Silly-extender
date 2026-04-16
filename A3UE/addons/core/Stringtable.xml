@@ -1,35 +1,221 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Project name="A3-Antistasi">
-    <Package name="A3UE-Your-Extender-Name">
-        <Key ID="STR_A3UE_params_YourExtenderName_ParamName">
-            <Original>This is the name of your parameter.</Original>
-            <French>Add localization here</French>
-            <Russian>Add localization here</Russian>
-            <German>Add localization here</German>
-            <Czech>Add localization here</Czech>
-            <Chinesesimp>Add localization here</Chinesesimp>
-            <Korean>Add localization here</Korean>
-            <Italian>Add localization here</Italian>
-            <Portuguese>Add localization here</Portuguese>
-            <Spanish>Add localization here</Spanish>
-            <Japanese>Add localization here</Japanese>
-            <Polish>Add localization here</Polish>
-            <Turkish>Add localization here</Turkish>
+    <Package name="A3UE-Silly-Extender">
+        <Key ID="STR_A3UE_params_SillyExtender_Party">
+            <Original>Enable Petros party</Original>
+            <French>Activer la fête de Petros</French>
+            <Russian>Включить вечеринку Петроса</Russian>
+            <German>Petros Party aktivieren</German>
+            <Czech>Povolit Petrosovu párty</Czech>
+            <Chinesesimp>启用彼得罗斯派对</Chinesesimp>
+            <Korean>페트로스 파티 활성화</Korean>
+            <Italian>Attiva la festa di Petros</Italian>
+            <Portuguese>Ativar festa do Petros</Portuguese>
+            <Spanish>Activar fiesta de Petros</Spanish>
+            <Japanese>ペトロスのパーティーを有効にする</Japanese>
+            <Polish>Włącz imprezę Petrosa</Polish>
+            <Turkish>Petros partisini etkinleştir</Turkish>
         </Key>
-        <Key ID="STR_A3UE_params_YourExtenderName_ParamName_desc">
-            <Original>This is the extended description of your parameter and its values, shown when hovering the mouse over the param name in the UI.</Original>
-            <French>Add localization here</French>
-            <Russian>Add localization here</Russian>
-            <German>Add localization here</German>
-            <Czech>Add localization here</Czech>
-            <Chinesesimp>Add localization here</Chinesesimp>
-            <Korean>Add localization here</Korean>
-            <Italian>Add localization here</Italian>
-            <Portuguese>Add localization here</Portuguese>
-            <Spanish>Add localization here</Spanish>
-            <Japanese>Add localization here</Japanese>
-            <Polish>Add localization here</Polish>
-            <Turkish>Add localization here</Turkish>
+        <Key ID="STR_A3UE_params_SillyExtender_Party_desc">
+            <Original>When enabled, Petros will start a disco party with lights, music and dancing every night during the configured hours. You can also dance with him.</Original>
+            <French>Lorsqu'activé, Petros lancera une fête disco avec lumières, musique et danse chaque nuit pendant les heures configurées. Vous pouvez également danser avec lui.</French>
+            <Russian>При включении Петрос будет устраивать дискотеку с огнями, музыкой и танцами каждую ночь в настроенное время. Вы тоже можете танцевать с ним.</Russian>
+            <German>Wenn aktiviert, startet Petros jede Nacht während der konfigurierten Stunden eine Disco-Party mit Lichtern, Musik und Tanz. Du kannst auch mit ihm tanzen.</German>
+            <Czech>Pokud je povoleno, Petros každou noc během nastavených hodin uspořádá diskotéku se světly, hudbou a tancem. Můžete se s ním také tancovat.</Czech>
+            <Chinesesimp>启用后，彼得罗斯会在每晚配置的时间段内举办迪斯科派对，有灯光、音乐和舞蹈。你也可以和他一起跳舞。</Chinesesimp>
+            <Korean>활성화하면 페트로스가 매일 밤 설정된 시간 동안 조명, 음악, 춤이 있는 디스코 파티를 엽니다. 당신도 그와 함께 춤출 수 있습니다.</Korean>
+            <Italian>Se abilitata, Petros darà il via a una festa disco con luci, musica e balli ogni notte durante le ore configurate. Puoi anche ballare con lui.</Italian>
+            <Portuguese>Quando ativado, Petros iniciará uma festa discoteca com luzes, música e dança todas as noites durante as horas configuradas. Você também pode dançar com ele.</Portuguese>
+            <Spanish>Cuando está activado, Petros comenzará una fiesta disco con luces, música y baile cada noche durante las horas configuradas. También puedes bailar con él.</Spanish>
+            <Japanese>有効にすると、ペトロスは毎晩設定された時間帯に、照明、音楽、ダンスのディスコパーティーを開始します。あなたも彼と一緒に踊ることができます。</Japanese>
+            <Polish>Po włączeniu Petros urządza dyskotekę ze światłami, muzyką i tańcem każdej nocy w skonfigurowanych godzinach. Możesz też z nim tańczyć.</Polish>
+            <Turkish>Etkinleştirildiğinde, Petros her gece yapılandırılmış saatlerde ışıklar, müzik ve dans ile bir diskotek partisi başlatır. Onunla da dans edebilirsiniz.</Turkish>
+        </Key>
+        
+        <Key ID="STR_A3UE_params_SillyExtender_PartyDuration">
+            <Original>Party end hour</Original>
+            <French>Heure de fin de la fête</French>
+            <Russian>Час окончания вечеринки</Russian>
+            <German>Party-Endzeit</German>
+            <Czech>Hodina konce párty</Czech>
+            <Chinesesimp>派对结束时间</Chinesesimp>
+            <Korean>파티 종료 시간</Korean>
+            <Italian>Ora di fine festa</Italian>
+            <Portuguese>Hora de fim da festa</Portuguese>
+            <Spanish>Hora de finalización de la fiesta</Spanish>
+            <Japanese>パーティー終了時間</Japanese>
+            <Polish>Godzina zakończenia imprezy</Polish>
+            <Turkish>Parti bitiş saati</Turkish>
+        </Key>
+        <Key ID="STR_A3UE_params_SillyExtender_PartyDuration_desc">
+            <Original>Defines the hour when the party ends. The party always starts at 21:00 and lasts until the selected hour (next day). For example, selecting 02:00 means the party will run from 21:00 until 02:00.</Original>
+            <French>Définit l'heure à laquelle la fête se termine. La fête commence toujours à 21h00 et dure jusqu'à l'heure sélectionnée (le jour suivant). Par exemple, sélectionner 02h00 signifie que la fête aura lieu de 21h00 à 02h00.</French>
+            <Russian>Определяет час окончания вечеринки. Вечеринка всегда начинается в 21:00 и продолжается до выбранного часа (следующего дня). Например, выбор 02:00 означает, что вечеринка будет идти с 21:00 до 02:00.</Russian>
+            <German>Legt die Stunde fest, zu der die Party endet. Die Party beginnt immer um 21:00 und dauert bis zur ausgewählten Stunde (am nächsten Tag). Wenn Sie z. B. 02:00 wählen, läuft die Party von 21:00 bis 02:00.</German>
+            <Czech>Určuje hodinu, kdy párty končí. Párty vždy začíná v 21:00 a trvá až do vybrané hodiny (následující den). Například výběrem 02:00 bude párty probíhat od 21:00 do 02:00.</Czech>
+            <Chinesesimp>定义派对结束的时间。派对总是在21:00开始，持续到所选时间（次日）。例如，选择02:00意味着派对将从21:00持续到02:00。</Chinesesimp>
+            <Korean>파티가 종료되는 시간을 정의합니다. 파티는 항상 21:00에 시작하여 선택한 시간(다음 날)까지 지속됩니다. 예를 들어 02:00을 선택하면 파티는 21:00부터 02:00까지 진행됩니다.</Korean>
+            <Italian>Definisce l'ora in cui termina la festa. La festa inizia sempre alle 21:00 e dura fino all'ora selezionata (giorno successivo). Ad esempio, selezionando le 02:00, la festa si svolgerà dalle 21:00 alle 02:00.</Italian>
+            <Portuguese>Define a hora em que a festa termina. A festa começa sempre às 21:00 e dura até a hora selecionada (dia seguinte). Por exemplo, selecionar 02:00 significa que a festa irá das 21:00 às 02:00.</Portuguese>
+            <Spanish>Define la hora en que termina la fiesta. La fiesta siempre comienza a las 21:00 y dura hasta la hora seleccionada (día siguiente). Por ejemplo, seleccionar las 02:00 significa que la fiesta se desarrollará de 21:00 a 02:00.</Spanish>
+            <Japanese>パーティーが終了する時間を定義します。パーティーは常に21:00に開始し、選択した時間（翌日）まで続きます。例えば、02:00を選択すると、パーティーは21:00から02:00まで行われます。</Japanese>
+            <Polish>Określa godzinę zakończenia imprezy. Impreza zawsze zaczyna się o 21:00 i trwa do wybranej godziny (następnego dnia). Na przykład wybór 02:00 oznacza, że impreza będzie trwać od 21:00 do 02:00.</Polish>
+            <Turkish>Partinin bittiği saati tanımlar. Parti her zaman 21:00'de başlar ve seçilen saate (ertesi gün) kadar sürer. Örneğin, 02:00 seçilmesi, partinin 21:00'den 02:00'ye kadar süreceği anlamına gelir.</Turkish>
+        </Key>
+        
+        <Key ID="STR_A3UE_params_SillyExtender_Spook">
+            <Original>Enable Petros spooking</Original>
+            <French>Activer l'effrayage de Petros</French>
+            <Russian>Включить пугание Петросом</Russian>
+            <German>Petros' Erschrecken aktivieren</German>
+            <Czech>Povolit Petrosovo strašení</Czech>
+            <Chinesesimp>启用彼得罗斯吓人</Chinesesimp>
+            <Korean>페트로스 놀라게 하기 활성화</Korean>
+            <Italian>Attiva lo spavento di Petros</Italian>
+            <Portuguese>Ativar susto do Petros</Portuguese>
+            <Spanish>Activar el susto de Petros</Spanish>
+            <Japanese>ペトロスの驚かしを有効にする</Japanese>
+            <Polish>Włącz straszenie Petrosa</Polish>
+            <Turkish>Petros'un korkutmasını etkinleştir</Turkish>
+        </Key>
+        <Key ID="STR_A3UE_params_SillyExtender_Spook_desc">
+            <Original>If a player stares at him for too long, Petros will turn around and scare the player.</Original>
+            <French>Si un joueur le fixe trop longtemps, Petros se retournera et fera peur au joueur.</French>
+            <Russian>Если игрок слишком долго смотрит на него, Петрос развернётся и напугает игрока.</Russian>
+            <German>Wenn ein Spieler ihn zu lange anstarrt, dreht sich Petros um und erschreckt den Spieler.</German>
+            <Czech>Pokud se na něj hráč dívá příliš dlouho, Petros se otočí a hráče vyleká.</Czech>
+            <Chinesesimp>如果玩家盯着他太久，彼得罗斯会转身吓唬玩家。</Chinesesimp>
+            <Korean>플레이어가 그를 너무 오래 응시하면 페트로스가 돌아서서 플레이어를 놀라게 합니다.</Korean>
+            <Italian>Se un giocatore lo fissa troppo a lungo, Petros si girerà e spaventerà il giocatore.</Italian>
+            <Portuguese>Se um jogador olhar fixamente para ele por muito tempo, Petros se virará e assustará o jogador.</Portuguese>
+            <Spanish>Si un jugador lo mira fijamente durante demasiado tiempo, Petros se dará la vuelta y asustará al jugador.</Spanish>
+            <Japanese>プレイヤーが長く見つめすぎると、ペトロスは振り返ってプレイヤーを驚かせます。</Japanese>
+            <Polish>Jeśli gracz wpatruje się w niego zbyt długo, Petros odwraca się i straszy gracza.</Polish>
+            <Turkish>Bir oyuncu ona çok uzun süre bakarsa, Petros arkasını döner ve oyuncuyu korkutur.</Turkish>
+        </Key>
+        
+        <Key ID="STR_A3UE_params_SillyExtender_Baloon">
+            <Original>Enable loot box balloon</Original>
+            <French>Activer le ballon de caisse de butin</French>
+            <Russian>Включить шарик для ящика с лутом</Russian>
+            <German>Beutekistenballon aktivieren</German>
+            <Czech>Povolit balónek loot boxu</Czech>
+            <Chinesesimp>启用战利品箱气球</Chinesesimp>
+            <Korean>전리품 상자 풍선 활성화</Korean>
+            <Italian>Attiva il palloncino della cassa del bottino</Italian>
+            <Portuguese>Ativar balão da caixa de saque</Portuguese>
+            <Spanish>Activar globo de la caja de botín</Spanish>
+            <Japanese>戦利品ボックスの風船を有効にする</Japanese>
+            <Polish>Włącz balon skrzynki z łupem</Polish>
+            <Turkish>Ganimet kutusu balonunu etkinleştir</Turkish>
+        </Key>
+        <Key ID="STR_A3UE_params_SillyExtender_Baloon_desc">
+            <Original>When enabled, the loot box will lose mass as you fill it with items. When its mass reaches near zero, the box will float up and explode with a popping sound, then reset.</Original>
+            <French>Lorsqu'activé, la caisse de butin perdra de la masse à mesure que vous la remplissez d'objets. Lorsque sa masse atteint presque zéro, la caisse s'élève et explose avec un bruit de pop, puis se réinitialise.</French>
+            <Russian>При включении ящик с лутом будет терять массу по мере наполнения предметами. Когда его масса приблизится к нулю, ящик взлетит и взорвётся с хлопающим звуком, а затем сбросится.</Russian>
+            <German>Wenn aktiviert, verliert die Beutekiste an Masse, während du sie mit Gegenständen füllst. Wenn ihre Masse fast Null erreicht, schwebt die Kiste auf und explodiert mit einem Knallgeräusch, dann setzt sie sich zurück.</German>
+            <Czech>Pokud je povoleno, bedna s kořistí ztrácí hmotnost, jak ji plníte předměty. Když její hmotnost dosáhne téměř nuly, bedna se vznese a exploduje s praskavým zvukem, poté se resetuje.</Czech>
+            <Chinesesimp>启用后，战利品箱在装入物品时会减轻重量。当重量接近零时，箱子会浮起并发出爆裂声爆炸，然后重置。</Chinesesimp>
+            <Korean>활성화하면 전리품 상자에 아이템을 채울수록 질량이 줄어듭니다. 질량이 거의 0에 도달하면 상자가 떠오르며 '펑' 소리와 함께 폭발한 후 초기화됩니다.</Korean>
+            <Italian>Quando abilitata, la cassa del bottino perde massa man mano che la riempi di oggetti. Quando la sua massa raggiunge quasi zero, la cassa si solleva ed esplode con un suono scoppiettante, quindi si ripristina.</Italian>
+            <Portuguese>Quando ativado, a caixa de saque perderá massa à medida que você a encher com itens. Quando sua massa atingir próximo de zero, a caixa flutuará e explodirá com um som de estouro e, em seguida, será reiniciada.</Portuguese>
+            <Spanish>Cuando está activado, la caja de botín perderá masa a medida que la llenas con objetos. Cuando su masa se acerque a cero, la caja flotará y explotará con un sonido de estallido, luego se reiniciará.</Spanish>
+            <Japanese>有効にすると、アイテムを詰めるごとに戦利品ボックスの質量が減少します。質量がほぼゼロになると、ボックスが浮き上がり、ポップ音とともに爆発してリセットされます。</Japanese>
+            <Polish>Po włączeniu skrzynka z łupem traci masę w miarę wypełniania jej przedmiotami. Gdy jej masa osiągnie blisko zera, skrzynka unosi się i eksploduje z trzaskiem, a następnie resetuje się.</Polish>
+            <Turkish>Etkinleştirildiğinde, ganimet kutusu eşyalarla dolduruldukça kütle kaybeder. Kütlesi sıfıra yaklaştığında, kutu yükselir ve patlama sesiyle patlar, ardından sıfırlanır.</Turkish>
+        </Key>
+        
+        <Key ID="STR_A3UE_params_SillyExtender_BaloonMassChange">
+            <Original>Balloon mass change speed</Original>
+            <French>Vitesse de changement de masse du ballon</French>
+            <Russian>Скорость изменения массы шарика</Russian>
+            <German>Geschwindigkeit der Ballonmassenänderung</German>
+            <Czech>Rychlost změny hmotnosti balónku</Czech>
+            <Chinesesimp>气球质量变化速度</Chinesesimp>
+            <Korean>풍선 질량 변화 속도</Korean>
+            <Italian>Velocità di cambiamento massa del palloncino</Italian>
+            <Portuguese>Velocidade de mudança de massa do balão</Portuguese>
+            <Spanish>Velocidad de cambio de masa del globo</Spanish>
+            <Japanese>風船の質量変化速度</Japanese>
+            <Polish>Szybkość zmiany masy balonu</Polish>
+            <Turkish>Balon kütle değişim hızı</Turkish>
+        </Key>
+        <Key ID="STR_A3UE_params_SillyExtender_BaloonMassChange_desc">
+            <Original>Controls how fast the loot box loses mass per item added. Higher values mean slower loss (more items needed to float).</Original>
+            <French>Contrôle la rapidité avec laquelle la caisse de butin perd de la masse par objet ajouté. Des valeurs plus élevées signifient une perte plus lente (plus d'objets nécessaires pour flotter).</French>
+            <Russian>Определяет, насколько быстро ящик с лутом теряет массу за каждый добавленный предмет. Более высокие значения означают более медленную потерю (требуется больше предметов для всплытия).</Russian>
+            <German>Bestimmt, wie schnell die Beutekiste pro hinzugefügtem Gegenstand an Masse verliert. Höhere Werte bedeuten langsamerer Verlust (mehr Gegenstände benötigt, um zu schweben).</German>
+            <Czech>Určuje, jak rychle bedna s kořistí ztrácí hmotnost za každý přidaný předmět. Vyšší hodnoty znamenají pomalejší ztrátu (k vznášení je potřeba více předmětů).</Czech>
+            <Chinesesimp>控制每个物品添加后战利品箱失去重量的速度。数值越高，损失越慢（需要更多物品才能浮起）。</Chinesesimp>
+            <Korean>추가된 아이템당 전리품 상자가 질량을 얼마나 빨리 잃는지 제어합니다. 값이 높을수록 손실이 느려집니다(뜨는 데 더 많은 아이템 필요).</Korean>
+            <Italian>Controlla la velocità con cui la cassa del bottino perde massa per ogni oggetto aggiunto. Valori più alti significano una perdita più lenta (sono necessari più oggetti per galleggiare).</Italian>
+            <Portuguese>Controla a rapidez com que a caixa de saque perde massa por item adicionado. Valores mais altos significam perda mais lenta (mais itens necessários para flutuar).</Portuguese>
+            <Spanish>Controla la rapidez con la que la caja de botín pierde masa por cada objeto añadido. Valores más altos significan una pérdida más lenta (se necesitan más objetos para flotar).</Spanish>
+            <Japanese>アイテム追加ごとの戦利品ボックスの質量減少速度を制御します。値が高いほど減少が遅くなります（浮くためにより多くのアイテムが必要）。</Japanese>
+            <Polish>Kontroluje, jak szybko skrzynka z łupem traci masę za każdy dodany przedmiot. Wyższe wartości oznaczają wolniejszą utratę (potrzeba więcej przedmiotów do unoszenia).</Polish>
+            <Turkish>Eklenen her eşya için ganimet kutusunun ne kadar hızlı kütle kaybettiğini kontrol eder. Daha yüksek değerler daha yavaş kayıp anlamına gelir (yüzmek için daha fazla eşya gerekir).</Turkish>
+        </Key>
+        
+        <Key ID="STR_A3UE_params_SillyExtender_ArsenalExplosion">
+            <Original>Enable arsenal explosion</Original>
+            <French>Activer l'explosion de l'arsenal</French>
+            <Russian>Включить взрыв арсенала</Russian>
+            <German>Arsenalexplosion aktivieren</German>
+            <Czech>Povolit výbuch arzenálu</Czech>
+            <Chinesesimp>启用军械库爆炸</Chinesesimp>
+            <Korean>무기고 폭발 활성화</Korean>
+            <Italian>Attiva esplosione dell'arsenale</Italian>
+            <Portuguese>Ativar explosão do arsenal</Portuguese>
+            <Spanish>Activar explosión del arsenal</Spanish>
+            <Japanese>アーセナル爆発を有効にする</Japanese>
+            <Polish>Włącz eksplozję arsenału</Polish>
+            <Turkish>Cephane patlamasını etkinleştir</Turkish>
+        </Key>
+        <Key ID="STR_A3UE_params_SillyExtender_ArsenalExplosion_desc">
+            <Original>When enabled, the arsenal box will accumulate mass from transferred items. Once the mass exceeds the limit, it will produce a countdown and then explode, throwing all nearby objects away (without dealing damage).</Original>
+            <French>Lorsqu'activé, la caisse d'arsenal accumulera de la masse à partir des objets transférés. Une fois que la masse dépasse la limite, elle produira un compte à rebours puis explosera, projetant tous les objets à proximité (sans infliger de dégâts).</French>
+            <Russian>При включении ящик арсенала будет накапливать массу от переносимых предметов. Когда масса превысит лимит, начнётся обратный отсчёт, затем взрыв, который отбросит все близлежащие объекты (без нанесения урона).</Russian>
+            <German>Wenn aktiviert, sammelt die Arsenalkiste Masse von transferierten Gegenständen. Sobald die Masse das Limit überschreitet, erfolgt ein Countdown und dann eine Explosion, die alle nahe gelegenen Objekte wegschleudert (ohne Schaden zu verursachen).</German>
+            <Czech>Pokud je povoleno, bedna arzenálu bude hromadit hmotnost z přenesených předmětů. Jakmile hmotnost překročí limit, spustí se odpočítávání a poté výbuch, který odhodí všechny blízké objekty (bez způsobení poškození).</Czech>
+            <Chinesesimp>启用后，军械库箱子会积累转移物品的质量。当质量超过限制时，将进行倒计时并爆炸，将所有附近的物体弹开（不造成伤害）。</Chinesesimp>
+            <Korean>활성화하면 무기고 상자가 전송된 아이템에서 질량을 축적합니다. 질량이 제한을 초과하면 카운트다운 후 폭발하여 주변의 모든 물체를 날려버립니다(피해 없음).</Korean>
+            <Italian>Se abilitata, la cassa dell'arsenale accumulerà massa dagli oggetti trasferiti. Una volta che la massa supera il limite, produrrà un conto alla rovescia e poi esploderà, lanciando via tutti gli oggetti vicini (senza infliggere danni).</Italian>
+            <Portuguese>Quando ativado, a caixa do arsenal acumulará massa a partir dos itens transferidos. Assim que a massa exceder o limite, ela fará uma contagem regressiva e explodirá, arremessando todos os objetos próximos (sem causar dano).</Portuguese>
+            <Spanish>Cuando está activado, la caja del arsenal acumulará masa a partir de los objetos transferidos. Una vez que la masa supere el límite, hará una cuenta regresiva y luego explotará, lanzando todos los objetos cercanos (sin causar daño).</Spanish>
+            <Japanese>有効にすると、アーセナルボックスは転送されたアイテムから質量を蓄積します。質量が制限を超えるとカウントダウンが発生し、爆発して近くのすべてのオブジェクトを吹き飛ばします（ダメージはありません）。</Japanese>
+            <Polish>Po włączeniu skrzynka arsenału będzie gromadzić masę z przeniesionych przedmiotów. Gdy masa przekroczy limit, nastąpi odliczanie, a następnie eksplozja, która odrzuci wszystkie pobliskie obiekty (bez zadawania obrażeń).</Polish>
+            <Turkish>Etkinleştirildiğinde, cephane kutusu aktarılan eşyalardan kütle biriktirir. Kütle limiti aştığında, bir geri sayım yapacak ve ardından patlayarak yakındaki tüm nesneleri fırlatacaktır (hasar vermeden).</Turkish>
+        </Key>
+        
+        <Key ID="STR_A3UE_params_SillyExtender_ArsenalExplosionLimit">
+            <Original>Arsenal explosion mass limit (kg)</Original>
+            <French>Limite de masse de l'explosion de l'arsenal (kg)</French>
+            <Russian>Лимит массы для взрыва арсенала (кг)</Russian>
+            <German>Massenlimit für Arsenalexplosion (kg)</German>
+            <Czech>Limit hmotnosti pro výbuch arzenálu (kg)</Czech>
+            <Chinesesimp>军械库爆炸质量限制（公斤）</Chinesesimp>
+            <Korean>무기고 폭발 질량 제한 (kg)</Korean>
+            <Italian>Limite di massa per l'esplosione dell'arsenale (kg)</Italian>
+            <Portuguese>Limite de massa para explosão do arsenal (kg)</Portuguese>
+            <Spanish>Límite de masa para la explosión del arsenal (kg)</Spanish>
+            <Japanese>アーセナル爆発の質量制限（kg）</Japanese>
+            <Polish>Limit masy eksplozji arsenału (kg)</Polish>
+            <Turkish>Cephane patlaması kütle sınırı (kg)</Turkish>
+        </Key>
+        <Key ID="STR_A3UE_params_SillyExtender_ArsenalExplosionLimit_desc">
+            <Original>Sets the mass threshold (in kilograms) that triggers the arsenal explosion. When the total transferred mass reaches this value, the explosion sequence begins.</Original>
+            <French>Définit le seuil de masse (en kilogrammes) qui déclenche l'explosion de l'arsenal. Lorsque la masse totale transférée atteint cette valeur, la séquence d'explosion commence.</French>
+            <Russian>Устанавливает порог массы (в килограммах), при котором происходит взрыв арсенала. Когда общая перенесённая масса достигает этого значения, начинается последовательность взрыва.</Russian>
+            <German>Legt die Massenschwelle (in Kilogramm) fest, die die Arsenalexplosion auslöst. Wenn die gesamte übertragene Masse diesen Wert erreicht, beginnt die Explosionssequenz.</German>
+            <Czech>Nastavuje hmotnostní práh (v kilogramech), který spouští výbuch arzenálu. Když celková přenesená hmotnost dosáhne této hodnoty, začne sekvence výbuchu.</Czech>
+            <Chinesesimp>设置触发军械库爆炸的质量阈值（公斤）。当总转移质量达到此值时，开始爆炸序列。</Chinesesimp>
+            <Korean>무기고 폭발을 트리거하는 질량 임계값(kg)을 설정합니다. 총 전송 질량이 이 값에 도달하면 폭발 시퀀스가 시작됩니다.</Korean>
+            <Italian>Imposta la soglia di massa (in chilogrammi) che attiva l'esplosione dell'arsenale. Quando la massa totale trasferita raggiunge questo valore, inizia la sequenza di esplosione.</Italian>
+            <Portuguese>Define o limite de massa (em quilogramas) que aciona a explosão do arsenal. Quando a massa total transferida atinge esse valor, a sequência de explosão começa.</Portuguese>
+            <Spanish>Establece el umbral de masa (en kilogramos) que activa la explosión del arsenal. Cuando la masa total transferida alcanza este valor, comienza la secuencia de explosión.</Spanish>
+            <Japanese>アーセナル爆発を引き起こす質量しきい値（kg）を設定します。転送された総質量がこの値に達すると、爆発シーケンスが開始されます。</Japanese>
+            <Polish>Ustawia próg masy (w kilogramach), który wyzwala eksplozję arsenału. Gdy całkowita przeniesiona masa osiągnie tę wartość, rozpoczyna się sekwencja eksplozji.</Polish>
+            <Turkish>Cephane patlamasını tetikleyen kütle eşiğini (kg cinsinden) ayarlar. Toplam aktarılan kütle bu değere ulaştığında patlama dizisi başlar.</Turkish>
         </Key>
     </Package>
 </Project>
